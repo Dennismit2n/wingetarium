@@ -1,14 +1,14 @@
 {
- "stand": "2026-11-21T11:40:31Z",
- "abgerufen": "2026-11-21T13:29:55Z",
- "pakete": 16465,
- "manifeste": 198886,
- "versionen": 71350,
- "kurznamen": 6068,
+ "stand": "2026-11-22T12:50:09Z",
+ "abgerufen": "2026-11-22T13:23:24Z",
+ "pakete": 16473,
+ "manifeste": 199283,
+ "versionen": 71460,
+ "kurznamen": 6071,
  "herausgeber": [
   [
    "Microsoft",
-   462
+   463
   ],
   [
    "Mozilla",
@@ -30,11 +30,11 @@
  "tags": [
   [
    "cli",
-   1025
+   1026
   ],
   [
    "ai",
-   785
+   786
   ],
   [
    "windows",
@@ -54,7 +54,7 @@
   ],
   [
    "llm",
-   446
+   447
   ],
   [
    "rust",
@@ -183,7 +183,7 @@
    "n": "PowerShell"
   },
   "JanDeDobbeleer.OhMyPosh": {
-   "v": "33.0.0",
+   "v": "33.2.0",
    "n": "Oh My Posh"
   },
   "Starship.Starship": {
@@ -247,7 +247,7 @@
    "n": "Podman Desktop"
   },
   "Docker.DockerDesktop": {
-   "v": "4.99.0",
+   "v": "4.100.0",
    "n": "Docker Desktop"
   },
   "Oracle.VirtualBox": {
@@ -435,7 +435,7 @@
    "n": "Sysinternals Suite"
   },
   "Microsoft.Sysinternals.ProcessExplorer": {
-   "v": "17.2",
+   "v": "17.21",
    "n": "Process Explorer"
   },
   "Microsoft.Sysinternals.RAMMap": {
@@ -535,7 +535,7 @@
    "n": "Zoom Workplace"
   },
   "Anthropic.Claude": {
-   "v": "6.28899.2",
+   "v": "6.28899.6",
    "n": "Claude"
   },
   "Anthropic.ClaudeCode": {
@@ -545,7 +545,7 @@
  },
  "fehlt": [],
  "grenzen": {
-  "treiber": 89,
+  "treiber": 90,
   "schriften": 23,
   "firefoxSprachen": 310,
   "anzeigetreiber": [],
@@ -553,6 +553,51 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-11-22",
+   "p": [
+    [
+     "AnujSharma.AIVoiceStudio",
+     "AI Voice Studio",
+     "2026.3.7"
+    ],
+    [
+     "HetaProject.HetaCompiler",
+     "heta-compiler",
+     "0.12.1"
+    ],
+    [
+     "hMailServer.hMailServer",
+     "hMailServer",
+     "5.7.2.3164"
+    ],
+    [
+     "HX.LumenbyHX",
+     "Lumen by HX",
+     "1.5.0"
+    ],
+    [
+     "KristianNagel.AstroDimmer",
+     "Astro Dimmer",
+     "1.5.0.0"
+    ],
+    [
+     "lhak.DependenciesWAS",
+     "DependenciesWAS",
+     "20241214"
+    ],
+    [
+     "Microsoft.MicrosoftODBCDriver17forSQLServe",
+     "MicrosoftODBCDriver17forSQLServe",
+     "17.10.5.1"
+    ],
+    [
+     "RobertasTa.SpeakDream",
+     "SpeakDream",
+     "1.0.0"
+    ]
+   ]
+  },
   {
    "d": "2026-11-21",
    "p": [
@@ -1299,6 +1344,11 @@
    "2026-11-21",
    16465,
    198886
+  ],
+  [
+   "2026-11-22",
+   16473,
+   199283
   ]
  ]
 }
