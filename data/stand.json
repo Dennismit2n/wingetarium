@@ -1,14 +1,14 @@
 {
- "stand": "2026-11-23T14:03:35Z",
- "abgerufen": "2026-11-23T16:01:51Z",
- "pakete": 16480,
- "manifeste": 199382,
- "versionen": 71487,
- "kurznamen": 6073,
+ "stand": "2026-11-24T13:41:09Z",
+ "abgerufen": "2026-11-24T15:55:32Z",
+ "pakete": 16501,
+ "manifeste": 200107,
+ "versionen": 71737,
+ "kurznamen": 6093,
  "herausgeber": [
   [
    "Microsoft",
-   463
+   464
   ],
   [
    "Mozilla",
@@ -30,15 +30,15 @@
  "tags": [
   [
    "cli",
-   1027
+   1028
   ],
   [
    "ai",
-   787
+   789
   ],
   [
    "windows",
-   508
+   509
   ],
   [
    "web",
@@ -49,16 +49,16 @@
    476
   ],
   [
+   "llm",
+   448
+  ],
+  [
    "browser",
    447
   ],
   [
-   "llm",
-   447
-  ],
-  [
    "rust",
-   394
+   393
   ],
   [
    "video",
@@ -66,19 +66,19 @@
   ],
   [
    "audio",
-   371
+   374
   ],
   [
    "terminal",
-   362
+   364
+  ],
+  [
+   "editor",
+   357
   ],
   [
    "web-browser",
    356
-  ],
-  [
-   "editor",
-   355
   ],
   [
    "programming",
@@ -98,7 +98,7 @@
   ],
   [
    "developer-tools",
-   332
+   334
   ],
   [
    "java",
@@ -115,7 +115,7 @@
    "n": "Mozilla Firefox (en-US)"
   },
   "Google.Chrome": {
-   "v": "158.0.8127.37",
+   "v": "158.0.8127.89",
    "n": "Google Chrome"
   },
   "Brave.Brave": {
@@ -183,7 +183,7 @@
    "n": "PowerShell"
   },
   "JanDeDobbeleer.OhMyPosh": {
-   "v": "33.2.0",
+   "v": "33.4.0",
    "n": "Oh My Posh"
   },
   "Starship.Starship": {
@@ -243,11 +243,11 @@
    "n": "Podman"
   },
   "RedHat.Podman-Desktop": {
-   "v": "1.30.7",
+   "v": "1.31.0",
    "n": "Podman Desktop"
   },
   "Docker.DockerDesktop": {
-   "v": "4.100.0",
+   "v": "4.100.1",
    "n": "Docker Desktop"
   },
   "Oracle.VirtualBox": {
@@ -343,11 +343,11 @@
    "n": "HandBrake"
   },
   "OBSProject.OBSStudio": {
-   "v": "33.0.1",
+   "v": "33.0.3",
    "n": "OBS Studio"
   },
   "yt-dlp.yt-dlp": {
-   "v": "2026.10.26",
+   "v": "2026.11.23",
    "n": "yt-dlp"
   },
   "GIMP.GIMP": {
@@ -395,7 +395,7 @@
    "n": "Ubisoft Connect"
   },
   "Discord.Discord": {
-   "v": "1.0.9269",
+   "v": "1.0.9270",
    "n": "Discord"
   },
   "Nvidia.GeForceNow": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.37.4",
+   "v": "12.38.1",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -483,7 +483,7 @@
    "n": "Insomnia"
   },
   "qBittorrent.qBittorrent": {
-   "v": "5.3.0",
+   "v": "5.3.1",
    "n": "qBittorrent"
   },
   "Bitwarden.Bitwarden": {
@@ -527,7 +527,7 @@
    "n": "Mozilla Thunderbird (en-US)"
   },
   "Telegram.TelegramDesktop": {
-   "v": "7.4.4",
+   "v": "7.4.6",
    "n": "Telegram Desktop"
   },
   "Zoom.Zoom": {
@@ -553,6 +553,131 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-11-24",
+   "p": [
+    [
+     "0x4D696E61.Kiwi",
+     "Kiwi",
+     "0.2.00"
+    ],
+    [
+     "ALMARFELD.P7SUniversalViewer",
+     "P7S Universal Viewer",
+     "2.0.0"
+    ],
+    [
+     "bircni.opentrack",
+     "opentrack",
+     "4.1.0"
+    ],
+    [
+     "DEEIX-AI.Winc",
+     "Winc",
+     "0.1.857"
+    ],
+    [
+     "drzdez.Markdownz",
+     "Markdownz",
+     "0.3.1"
+    ],
+    [
+     "ExplodingCB.Indicative",
+     "Indicative",
+     "0.1.1"
+    ],
+    [
+     "FandsSoftware.Amanu",
+     "Amanu",
+     "0.6.1"
+    ],
+    [
+     "gjnail.Heft",
+     "Heft",
+     "1.1.0"
+    ],
+    [
+     "Hyeon.Bloom",
+     "Bloom",
+     "1.5.1"
+    ],
+    [
+     "KDLTECH.TidyDesk",
+     "KDL TidyDesk",
+     "0.7.1"
+    ],
+    [
+     "KIR.Szafir.EXE",
+     "Szafir",
+     "2.0.0.711"
+    ],
+    [
+     "Melodex.Melodex",
+     "Melodex",
+     "0.7.8"
+    ],
+    [
+     "Microsoft.msstore-cli",
+     "Microsoft Store CLI",
+     "0.4.3"
+    ],
+    [
+     "Moductus.Moductus",
+     "Moductus",
+     "0.4.0"
+    ],
+    [
+     "Nemu-x.SwissKnifeGraph",
+     "SwissKnife for MS Graph",
+     "2.0.0"
+    ],
+    [
+     "OnelightCyber.XWinCode",
+     "XWinCode",
+     "2.0.0"
+    ],
+    [
+     "PriyanshuGeTRekT.BrightnessTray",
+     "Brightness Tray",
+     "1.1.1"
+    ],
+    [
+     "TAPATCH.WaveCheck",
+     "WaveCheck",
+     "1.0.8"
+    ],
+    [
+     "Tudiapps.Portlight",
+     "Portlight",
+     "0.1.0"
+    ],
+    [
+     "UdiBurg.BurgBackup",
+     "Burg Backup",
+     "2.1.6"
+    ],
+    [
+     "VladyslavFedoniuk.RSSly",
+     "RSSly",
+     "2026.10.1"
+    ],
+    [
+     "VladyslavFedoniuk.Snoq",
+     "Snoq",
+     "2026.10.1"
+    ],
+    [
+     "VladyslavFedoniuk.TabChart",
+     "TabChart",
+     "2026.10.1"
+    ],
+    [
+     "XrmGhost.Cli",
+     "XrmGhost CLI",
+     "1.7.7"
+    ]
+   ]
+  },
   {
    "d": "2026-11-23",
    "p": [
@@ -1394,6 +1519,11 @@
    "2026-11-23",
    16480,
    199382
+  ],
+  [
+   "2026-11-24",
+   16501,
+   200107
   ]
  ]
 }
