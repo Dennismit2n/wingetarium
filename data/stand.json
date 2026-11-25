@@ -1,10 +1,10 @@
 {
- "stand": "2026-11-24T13:41:09Z",
- "abgerufen": "2026-11-24T15:55:32Z",
- "pakete": 16501,
- "manifeste": 200107,
- "versionen": 71737,
- "kurznamen": 6093,
+ "stand": "2026-11-25T13:29:05Z",
+ "abgerufen": "2026-11-25T15:38:46Z",
+ "pakete": 16527,
+ "manifeste": 200704,
+ "versionen": 71854,
+ "kurznamen": 6111,
  "herausgeber": [
   [
    "Microsoft",
@@ -30,11 +30,11 @@
  "tags": [
   [
    "cli",
-   1028
+   1031
   ],
   [
    "ai",
-   789
+   795
   ],
   [
    "windows",
@@ -50,7 +50,7 @@
   ],
   [
    "llm",
-   448
+   450
   ],
   [
    "browser",
@@ -58,7 +58,7 @@
   ],
   [
    "rust",
-   393
+   394
   ],
   [
    "video",
@@ -70,7 +70,7 @@
   ],
   [
    "terminal",
-   364
+   366
   ],
   [
    "editor",
@@ -98,7 +98,7 @@
   ],
   [
    "developer-tools",
-   334
+   335
   ],
   [
    "java",
@@ -106,7 +106,7 @@
   ],
   [
    "electron",
-   326
+   328
   ]
  ],
  "auswahl": {
@@ -131,7 +131,7 @@
    "n": "Zen Browser"
   },
   "LibreWolf.LibreWolf": {
-   "v": "160.0.1-1",
+   "v": "161.0-1",
    "n": "LibreWolf"
   },
   "Microsoft.Edge": {
@@ -151,7 +151,7 @@
    "n": "Visual Studio Community 2022"
   },
   "JetBrains.Toolbox": {
-   "v": "3.9.1.0",
+   "v": "3.9.2.0",
    "n": "JetBrains Toolbox"
   },
   "Notepad++.Notepad++": {
@@ -359,7 +359,7 @@
    "n": "Inkscape"
   },
   "KDE.Krita": {
-   "v": "5.3.4.1",
+   "v": "5.3.5.0",
    "n": "Krita"
   },
   "BlenderFoundation.Blender": {
@@ -387,7 +387,7 @@
    "n": "GOG GALAXY"
   },
   "ElectronicArts.EADesktop": {
-   "v": "13.832.0.6345",
+   "v": "13.836.0.6349",
    "n": "EA app"
   },
   "Ubisoft.Connect": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.38.1",
+   "v": "12.38.3",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -523,7 +523,7 @@
    "n": "Qalculate!"
   },
   "Mozilla.Thunderbird": {
-   "v": "160.0",
+   "v": "161.0",
    "n": "Mozilla Thunderbird (en-US)"
   },
   "Telegram.TelegramDesktop": {
@@ -553,6 +553,141 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-11-25",
+   "p": [
+    [
+     "Amluto.Steps",
+     "Steps by Amluto",
+     "1.0.2"
+    ],
+    [
+     "Aqua.Sharply",
+     "Sharply",
+     "1.4.1"
+    ],
+    [
+     "arnab825.MissionControl",
+     "Mission Control",
+     "3.8.1"
+    ],
+    [
+     "AutoIDM.pdt",
+     "pdt",
+     "0.1.13"
+    ],
+    [
+     "echoHello.Pidex",
+     "pidex",
+     "2026.9.28.2"
+    ],
+    [
+     "FaizanAshiq.Tinysnap",
+     "Tinysnap",
+     "1.5.5"
+    ],
+    [
+     "HollerBell.HollerBell",
+     "Holler Bell",
+     "1.7.0"
+    ],
+    [
+     "KalkmanCode.Beamer",
+     "Beamer",
+     "1.5.13"
+    ],
+    [
+     "khanhtd36.lazygit-khanhtd36",
+     "lazygit-khanhtd36",
+     "0.65.1"
+    ],
+    [
+     "kimmansur.Gaugely",
+     "Gaugely",
+     "0.8.0"
+    ],
+    [
+     "LeandroFerreira.3DNewEraAI",
+     "3D New Era AI",
+     "3.1.0"
+    ],
+    [
+     "lemueldls.typbase",
+     "Typbase",
+     "0.5.3"
+    ],
+    [
+     "Liasoft.covdbg",
+     "covdbg",
+     "1.4.0"
+    ],
+    [
+     "markdown-office.mdoffice",
+     "mdoffice",
+     "0.2.2"
+    ],
+    [
+     "maxnevans.CommandPaletteLLM",
+     "Command Palette LLM",
+     "0.1.0"
+    ],
+    [
+     "PED.CpuThermometar",
+     "CPU thermometer",
+     "0.1.0"
+    ],
+    [
+     "RareWares.OggEnc2",
+     "OggEnc2",
+     "2.88"
+    ],
+    [
+     "smarciva.smarcivaZIP",
+     "smarcivaZIP",
+     "1.0.0"
+    ],
+    [
+     "SolimarkLLC.ScribeHold",
+     "ScribeHold",
+     "1.1.41.7138"
+    ],
+    [
+     "StrictLLM.StrictLLM",
+     "StrictLLM Chat",
+     "2.2.8"
+    ],
+    [
+     "Thebanri.LimoniVoice",
+     "Limoni Voice",
+     "1.17.10"
+    ],
+    [
+     "ThinkWatchProject.ThinkWatchLite",
+     "ThinkWatch Lite",
+     "2026.10.34"
+    ],
+    [
+     "TipTeknologiiPraksisAS.TapMap",
+     "TapMap",
+     "1.14.7"
+    ],
+    [
+     "Trustfall.Parterre",
+     "parterre",
+     "0.5.1"
+    ],
+    [
+     "tstone-1.tpdf",
+     "tpdf",
+     "26.11.14"
+    ],
+    [
+     "XBOX.cli",
+     "XBOX CLI",
+     "0.5.1"
+    ]
+   ]
+  },
   {
    "d": "2026-11-24",
    "p": [
@@ -1524,6 +1659,11 @@
    "2026-11-24",
    16501,
    200107
+  ],
+  [
+   "2026-11-25",
+   16527,
+   200704
   ]
  ]
 }
