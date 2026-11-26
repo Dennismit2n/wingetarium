@@ -1,10 +1,10 @@
 {
- "stand": "2026-11-25T13:29:05Z",
- "abgerufen": "2026-11-25T15:38:46Z",
- "pakete": 16527,
- "manifeste": 200704,
- "versionen": 71854,
- "kurznamen": 6111,
+ "stand": "2026-11-26T14:21:32Z",
+ "abgerufen": "2026-11-26T15:21:42Z",
+ "pakete": 16557,
+ "manifeste": 201267,
+ "versionen": 72015,
+ "kurznamen": 6131,
  "herausgeber": [
   [
    "Microsoft",
@@ -30,15 +30,15 @@
  "tags": [
   [
    "cli",
-   1031
+   1035
   ],
   [
    "ai",
-   795
+   797
   ],
   [
    "windows",
-   509
+   512
   ],
   [
    "web",
@@ -50,7 +50,7 @@
   ],
   [
    "llm",
-   450
+   452
   ],
   [
    "browser",
@@ -58,7 +58,7 @@
   ],
   [
    "rust",
-   394
+   395
   ],
   [
    "video",
@@ -66,27 +66,27 @@
   ],
   [
    "audio",
-   374
+   375
   ],
   [
    "terminal",
-   366
+   369
   ],
   [
    "editor",
    357
   ],
   [
+   "programming",
+   356
+  ],
+  [
    "web-browser",
    356
   ],
   [
-   "programming",
-   355
-  ],
-  [
    "agent",
-   341
+   342
   ],
   [
    "foss",
@@ -94,11 +94,11 @@
   ],
   [
    "large-language-model",
-   337
+   338
   ],
   [
    "developer-tools",
-   335
+   336
   ],
   [
    "java",
@@ -139,11 +139,11 @@
    "n": "Microsoft Edge"
   },
   "Microsoft.VisualStudioCode": {
-   "v": "1.146.0",
+   "v": "1.148.0",
    "n": "Microsoft Visual Studio Code"
   },
   "ZedIndustries.Zed": {
-   "v": "1.29.3",
+   "v": "1.30.2",
    "n": "Zed"
   },
   "Microsoft.VisualStudio.2022.Community": {
@@ -259,7 +259,7 @@
    "n": "Git"
   },
   "GitHub.cli": {
-   "v": "2.105.0",
+   "v": "2.106.0",
    "n": "GitHub CLI"
   },
   "GitHub.GitHubDesktop": {
@@ -475,11 +475,11 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.38.3",
+   "v": "12.38.5",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
-   "v": "13.4.0",
+   "v": "13.5.0",
    "n": "Insomnia"
   },
   "qBittorrent.qBittorrent": {
@@ -539,13 +539,13 @@
    "n": "Claude"
   },
   "Anthropic.ClaudeCode": {
-   "v": "2.1.330",
+   "v": "2.1.332",
    "n": "Claude Code"
   }
  },
  "fehlt": [],
  "grenzen": {
-  "treiber": 90,
+  "treiber": 91,
   "schriften": 23,
   "firefoxSprachen": 310,
   "anzeigetreiber": [],
@@ -553,6 +553,161 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-11-26",
+   "p": [
+    [
+     "099popovB2c.OpenToolbox",
+     "OpenToolbox",
+     "0.4.1"
+    ],
+    [
+     "AgenticAIFoundation.gooseCLI.CUDA",
+     "goose CLI (CUDA)",
+     "1.61.1"
+    ],
+    [
+     "Alexbed.ALMP",
+     "Alexbed Light Media Player",
+     "8.3.0"
+    ],
+    [
+     "Alirul.Aideo",
+     "Aideo",
+     "0.9.10"
+    ],
+    [
+     "CathedralOS.Omega",
+     "Omega",
+     "0.1.0-alpha.3"
+    ],
+    [
+     "chrisdfennell.Pickets",
+     "Pickets",
+     "1.17.1"
+    ],
+    [
+     "Cyberneura.Astragal",
+     "Astragal",
+     "0.8.0"
+    ],
+    [
+     "DiskMend.DiskMend",
+     "DiskMend",
+     "1.0.19"
+    ],
+    [
+     "DonislawDev.TestingFilesGenerator.CLI",
+     "Testing Files Generator CLI",
+     "0.4.0"
+    ],
+    [
+     "erict16.RagdollMail",
+     "Ragdoll Mail",
+     "0.11.1"
+    ],
+    [
+     "EvarinthoSec.mtop",
+     "mtop",
+     "1.1.0"
+    ],
+    [
+     "FernandoErazo.TrafficBar",
+     "TrafficBar",
+     "1.2.0"
+    ],
+    [
+     "FrancescoBianco.PragmaChess",
+     "Pragma Chess",
+     "0.4.0"
+    ],
+    [
+     "hadufer.AIUsageMonitor",
+     "AI Usage Monitor",
+     "1.7.2"
+    ],
+    [
+     "HetoAndrade.DriverStatus",
+     "DriverStatus",
+     "1.10.0307"
+    ],
+    [
+     "idrispwala-web.golden-rules",
+     "golden-rules",
+     "0.1.1"
+    ],
+    [
+     "KeyNub.LicdTool",
+     "KeyNub licd-tool",
+     "1.1.1"
+    ],
+    [
+     "MilanMilanovic.AzTree",
+     "aztree",
+     "0.6.1"
+    ],
+    [
+     "NickOtmazgin.FluentVoicePro",
+     "FluentVoice Pro",
+     "1.6.7"
+    ],
+    [
+     "olamide226.avar",
+     "avar",
+     "0.14.2"
+    ],
+    [
+     "PayMaster.InputFixer",
+     "Input Fixer",
+     "1.1.36.72"
+    ],
+    [
+     "QuBI.QBrowse",
+     "QBrowse",
+     "1.5.1"
+    ],
+    [
+     "SafeDep.pmg",
+     "pmg",
+     "0.30.0"
+    ],
+    [
+     "Sanford.lshn",
+     "lshn",
+     "0.6.0"
+    ],
+    [
+     "TAPATCH.LinkMass",
+     "LinkMass",
+     "1.0.7"
+    ],
+    [
+     "TechyGeeksHome.AppGeek",
+     "AppGeek",
+     "1.1.4"
+    ],
+    [
+     "TechyGeeksHome.CleanGeek",
+     "CleanGeek",
+     "1.0.5"
+    ],
+    [
+     "TechyGeeksHome.DiskGeek",
+     "DiskGeek",
+     "1.1.1"
+    ],
+    [
+     "Wrench.Dashio",
+     "Dashio",
+     "0.1.2"
+    ],
+    [
+     "yubin1-0-4-6.AIRadar",
+     "AI Radar",
+     "0.1.1"
+    ]
+   ]
+  },
   {
    "d": "2026-11-25",
    "p": [
@@ -1664,6 +1819,11 @@
    "2026-11-25",
    16527,
    200704
+  ],
+  [
+   "2026-11-26",
+   16557,
+   201267
   ]
  ]
 }
