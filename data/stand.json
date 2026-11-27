@@ -1,14 +1,14 @@
 {
- "stand": "2026-11-26T14:21:32Z",
- "abgerufen": "2026-11-26T15:21:42Z",
- "pakete": 16557,
- "manifeste": 201267,
- "versionen": 72015,
- "kurznamen": 6131,
+ "stand": "2026-11-27T13:25:04Z",
+ "abgerufen": "2026-11-27T15:09:13Z",
+ "pakete": 16579,
+ "manifeste": 201680,
+ "versionen": 72011,
+ "kurznamen": 6148,
  "herausgeber": [
   [
    "Microsoft",
-   464
+   465
   ],
   [
    "Mozilla",
@@ -30,11 +30,11 @@
  "tags": [
   [
    "cli",
-   1035
+   1038
   ],
   [
    "ai",
-   797
+   798
   ],
   [
    "windows",
@@ -42,7 +42,7 @@
   ],
   [
    "web",
-   494
+   496
   ],
   [
    "cross-platform",
@@ -50,23 +50,23 @@
   ],
   [
    "llm",
-   452
+   454
   ],
   [
    "browser",
-   447
+   449
   ],
   [
    "rust",
-   395
+   397
   ],
   [
    "video",
-   381
+   382
   ],
   [
    "audio",
-   375
+   376
   ],
   [
    "terminal",
@@ -86,19 +86,19 @@
   ],
   [
    "agent",
-   342
+   343
+  ],
+  [
+   "large-language-model",
+   339
   ],
   [
    "foss",
    339
   ],
   [
-   "large-language-model",
-   338
-  ],
-  [
    "developer-tools",
-   336
+   337
   ],
   [
    "java",
@@ -183,7 +183,7 @@
    "n": "PowerShell"
   },
   "JanDeDobbeleer.OhMyPosh": {
-   "v": "33.4.0",
+   "v": "33.4.1",
    "n": "Oh My Posh"
   },
   "Starship.Starship": {
@@ -263,7 +263,7 @@
    "n": "GitHub CLI"
   },
   "GitHub.GitHubDesktop": {
-   "v": "3.7.0",
+   "v": "3.7.1",
    "n": "GitHub Desktop"
   },
   "TortoiseGit.TortoiseGit": {
@@ -323,7 +323,7 @@
    "n": "TIDAL"
   },
   "Spotify.Spotify": {
-   "v": "1.3.10.2586.g81a118a22460",
+   "v": "1.3.11.2657.gab535a3f4acc",
    "n": "Spotify"
   },
   "th-ch.YouTubeMusic": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.38.5",
+   "v": "12.38.6",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -527,7 +527,7 @@
    "n": "Mozilla Thunderbird (en-US)"
   },
   "Telegram.TelegramDesktop": {
-   "v": "7.4.6",
+   "v": "7.4.7",
    "n": "Telegram Desktop"
   },
   "Zoom.Zoom": {
@@ -553,6 +553,121 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-11-27",
+   "p": [
+    [
+     "ardanlabs.kronk",
+     "Kronk",
+     "1.32.8"
+    ],
+    [
+     "BatchDocProcessor.BatchDocProcessor",
+     "BatchDocProcessor",
+     "1.0.0"
+    ],
+    [
+     "bookoteka.bookoteka",
+     "bookoteka",
+     "1.0.1"
+    ],
+    [
+     "dagsommer.boks",
+     "Boks",
+     "0.1.23"
+    ],
+    [
+     "devnull03.qrate",
+     "qrate",
+     "0.7.1"
+    ],
+    [
+     "JiaPeng.SlidePace",
+     "SlidePace",
+     "0.2.1"
+    ],
+    [
+     "KristjanHS.TranscribeOffline",
+     "Transcribe Offline",
+     "0.2.8"
+    ],
+    [
+     "Microsoft.Z3",
+     "Z3 Theorem Prover",
+     "5.1.0"
+    ],
+    [
+     "myYangyunfan.DSHDesktop",
+     "DSH Desktop",
+     "1.1.2"
+    ],
+    [
+     "okzea.WindowRescue",
+     "Window Rescue",
+     "0.1.3"
+    ],
+    [
+     "playLAN.playLAN",
+     "playLAN",
+     "0.7.3"
+    ],
+    [
+     "Ronnybest.SonarHotkeys",
+     "SonarHotkeys",
+     "3.0.0"
+    ],
+    [
+     "spizganed.QuickBuds",
+     "QuickBuds",
+     "6.4.2"
+    ],
+    [
+     "Sweepr.SweeprCleaner",
+     "SWEEPR Cleaner",
+     "0.1.0"
+    ],
+    [
+     "TAPATCH.DownSample",
+     "DownSample",
+     "1.0.7"
+    ],
+    [
+     "TAPATCH.FlowDesk",
+     "FlowDesk",
+     "1.0.7"
+    ],
+    [
+     "TAPATCH.ForeverCrypt",
+     "ForeverCrypt",
+     "1.0.6"
+    ],
+    [
+     "TAPATCH.NetPulse",
+     "NetPulse",
+     "1.0.8"
+    ],
+    [
+     "TAPATCH.OpTask",
+     "OpTask",
+     "1.0.7"
+    ],
+    [
+     "trondage.PrinterStatus",
+     "PrinterStatus",
+     "2026.10.22333"
+    ],
+    [
+     "we-data-ch.TypR",
+     "TypR",
+     "0.6.1"
+    ],
+    [
+     "YenebebSchwarze.YARC",
+     "YARC",
+     "0.3.7"
+    ]
+   ]
+  },
   {
    "d": "2026-11-26",
    "p": [
@@ -1824,6 +1939,11 @@
    "2026-11-26",
    16557,
    201267
+  ],
+  [
+   "2026-11-27",
+   16579,
+   201680
   ]
  ]
 }
