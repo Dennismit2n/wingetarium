@@ -1,10 +1,10 @@
 {
- "stand": "2026-11-27T13:25:04Z",
- "abgerufen": "2026-11-27T15:09:13Z",
- "pakete": 16579,
- "manifeste": 201680,
- "versionen": 72011,
- "kurznamen": 6148,
+ "stand": "2026-11-28T12:14:33Z",
+ "abgerufen": "2026-11-28T14:14:41Z",
+ "pakete": 16584,
+ "manifeste": 202031,
+ "versionen": 72107,
+ "kurznamen": 6152,
  "herausgeber": [
   [
    "Microsoft",
@@ -34,7 +34,7 @@
   ],
   [
    "ai",
-   798
+   799
   ],
   [
    "windows",
@@ -70,7 +70,7 @@
   ],
   [
    "terminal",
-   369
+   370
   ],
   [
    "editor",
@@ -367,7 +367,7 @@
    "n": "blender"
   },
   "ShareX.ShareX": {
-   "v": "22.4.0",
+   "v": "22.5.0",
    "n": "ShareX"
   },
   "Flameshot.Flameshot": {
@@ -553,6 +553,36 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-11-28",
+   "p": [
+    [
+     "EvotecIT.OfficeIMO.Studio",
+     "OfficeIMO Studio",
+     "0.1.9767"
+    ],
+    [
+     "Marchen-orz.Sshairy",
+     "Sshairy",
+     "0.3.2"
+    ],
+    [
+     "MoveWeight.ROMarr",
+     "ROMarr",
+     "1.14.2"
+    ],
+    [
+     "TAPATCH.Callback",
+     "Callback",
+     "1.0.4"
+    ],
+    [
+     "UnboundAngel.RuForge",
+     "RuForge",
+     "0.6.1"
+    ]
+   ]
+  },
   {
    "d": "2026-11-27",
    "p": [
@@ -1944,6 +1974,11 @@
    "2026-11-27",
    16579,
    201680
+  ],
+  [
+   "2026-11-28",
+   16584,
+   202031
   ]
  ]
 }
