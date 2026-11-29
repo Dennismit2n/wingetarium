@@ -1,10 +1,10 @@
 {
- "stand": "2026-11-28T12:14:33Z",
- "abgerufen": "2026-11-28T14:14:41Z",
- "pakete": 16584,
- "manifeste": 202031,
- "versionen": 72107,
- "kurznamen": 6152,
+ "stand": "2026-11-29T12:48:06Z",
+ "abgerufen": "2026-11-29T14:18:18Z",
+ "pakete": 16587,
+ "manifeste": 202324,
+ "versionen": 72196,
+ "kurznamen": 6153,
  "herausgeber": [
   [
    "Microsoft",
@@ -34,7 +34,7 @@
   ],
   [
    "ai",
-   799
+   800
   ],
   [
    "windows",
@@ -70,7 +70,7 @@
   ],
   [
    "terminal",
-   370
+   371
   ],
   [
    "editor",
@@ -553,6 +553,26 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-11-29",
+   "p": [
+    [
+     "ChisomoBanzi.Serpentine3D",
+     "Serpentine3D",
+     "0.13.1"
+    ],
+    [
+     "OpenExtract.OpenExtract",
+     "OpenExtract",
+     "0.22.0"
+    ],
+    [
+     "Vibe42.Vibe42",
+     "Vibe42",
+     "0.18.4"
+    ]
+   ]
+  },
   {
    "d": "2026-11-28",
    "p": [
@@ -1979,6 +1999,11 @@
    "2026-11-28",
    16584,
    202031
+  ],
+  [
+   "2026-11-29",
+   16587,
+   202324
   ]
  ]
 }
