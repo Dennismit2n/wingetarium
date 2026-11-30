@@ -1,9 +1,9 @@
 {
- "stand": "2026-11-29T12:48:06Z",
- "abgerufen": "2026-11-29T14:18:18Z",
+ "stand": "2026-11-30T15:40:07Z",
+ "abgerufen": "2026-11-30T16:59:08Z",
  "pakete": 16587,
- "manifeste": 202324,
- "versionen": 72196,
+ "manifeste": 202688,
+ "versionen": 72299,
  "kurznamen": 6153,
  "herausgeber": [
   [
@@ -127,7 +127,7 @@
    "n": "Vivaldi"
   },
   "Zen-Team.Zen-Browser": {
-   "v": "1.24.3b",
+   "v": "1.25b",
    "n": "Zen Browser"
   },
   "LibreWolf.LibreWolf": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.38.6",
+   "v": "12.39.1",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -2004,6 +2004,11 @@
    "2026-11-29",
    16587,
    202324
+  ],
+  [
+   "2026-11-30",
+   16587,
+   202688
   ]
  ]
 }
