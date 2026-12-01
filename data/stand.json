@@ -1,10 +1,10 @@
 {
- "stand": "2026-11-30T15:40:07Z",
- "abgerufen": "2026-11-30T16:59:08Z",
- "pakete": 16587,
- "manifeste": 202688,
- "versionen": 72299,
- "kurznamen": 6153,
+ "stand": "2026-12-01T22:23:37Z",
+ "abgerufen": "2026-12-01T23:55:34Z",
+ "pakete": 16608,
+ "manifeste": 203369,
+ "versionen": 72445,
+ "kurznamen": 6168,
  "herausgeber": [
   [
    "Microsoft",
@@ -30,19 +30,19 @@
  "tags": [
   [
    "cli",
-   1038
+   1040
   ],
   [
    "ai",
-   800
+   802
   ],
   [
    "windows",
-   512
+   513
   ],
   [
    "web",
-   496
+   497
   ],
   [
    "cross-platform",
@@ -50,15 +50,15 @@
   ],
   [
    "llm",
-   454
+   455
   ],
   [
    "browser",
-   449
+   450
   ],
   [
    "rust",
-   397
+   398
   ],
   [
    "video",
@@ -66,22 +66,22 @@
   ],
   [
    "audio",
-   376
+   377
   ],
   [
    "terminal",
-   371
+   372
   ],
   [
    "editor",
    357
   ],
   [
-   "programming",
-   356
+   "web-browser",
+   357
   ],
   [
-   "web-browser",
+   "programming",
    356
   ],
   [
@@ -90,7 +90,7 @@
   ],
   [
    "large-language-model",
-   339
+   340
   ],
   [
    "foss",
@@ -151,7 +151,7 @@
    "n": "Visual Studio Community 2022"
   },
   "JetBrains.Toolbox": {
-   "v": "3.9.2.0",
+   "v": "3.10.0.0",
    "n": "JetBrains Toolbox"
   },
   "Notepad++.Notepad++": {
@@ -163,7 +163,7 @@
    "n": "Sublime Text 4"
   },
   "Neovim.Neovim": {
-   "v": "0.12.6",
+   "v": "0.12.7",
    "n": "Neovim"
   },
   "GodotEngine.GodotEngine": {
@@ -207,7 +207,7 @@
    "n": "Python 3.13"
   },
   "OpenJS.NodeJS.LTS": {
-   "v": "26.13.1",
+   "v": "26.14.0",
    "n": "Node.js (LTS)"
   },
   "Microsoft.DotNet.SDK.9": {
@@ -247,7 +247,7 @@
    "n": "Podman Desktop"
   },
   "Docker.DockerDesktop": {
-   "v": "4.100.1",
+   "v": "4.101.0",
    "n": "Docker Desktop"
   },
   "Oracle.VirtualBox": {
@@ -299,7 +299,7 @@
    "n": "Syncthing"
   },
   "Nextcloud.NextcloudDesktop": {
-   "v": "35.0.3",
+   "v": "35.0.5",
    "n": "Nextcloud"
   },
   "VideoLAN.VLC": {
@@ -395,11 +395,11 @@
    "n": "Ubisoft Connect"
   },
   "Discord.Discord": {
-   "v": "1.0.9270",
+   "v": "1.0.9271",
    "n": "Discord"
   },
   "Nvidia.GeForceNow": {
-   "v": "2.0.90.138",
+   "v": "2.0.91.121",
    "n": "NVIDIA GeForce NOW"
   },
   "Orbmu2k.nvidiaProfileInspector": {
@@ -447,7 +447,7 @@
    "n": "Autoruns"
   },
   "RevoUninstaller.RevoUninstaller": {
-   "v": "2.7.2",
+   "v": "2.7.5",
    "n": "Revo Uninstaller"
   },
   "Rufus.Rufus": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.39.1",
+   "v": "12.39.2",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -515,7 +515,7 @@
    "n": "Joplin"
   },
   "Notion.Notion": {
-   "v": "7.44.1",
+   "v": "7.46.0",
    "n": "Notion"
   },
   "Qalculate.Qalculate": {
@@ -539,7 +539,7 @@
    "n": "Claude"
   },
   "Anthropic.ClaudeCode": {
-   "v": "2.1.332",
+   "v": "2.1.333",
    "n": "Claude Code"
   }
  },
@@ -553,6 +553,121 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-01",
+   "p": [
+    [
+     "Aurelitec.Thumbico",
+     "Thumbico",
+     "2.0.0"
+    ],
+    [
+     "Bananify.Blanc",
+     "Blanc",
+     "1.54.0"
+    ],
+    [
+     "BandBinder.BandBinder",
+     "BandBinder",
+     "1.7.4"
+    ],
+    [
+     "cutver.cutver",
+     "Cutver",
+     "0.22.1"
+    ],
+    [
+     "eldriic.WisperKit",
+     "WisperKit",
+     "0.3.0"
+    ],
+    [
+     "FabrizioBalliano.DriveCraft",
+     "DriveCraft",
+     "0.14.0"
+    ],
+    [
+     "Fresh600.NTIV",
+     "NTIV",
+     "0.5.0"
+    ],
+    [
+     "M4elstr0m.gophoner",
+     "gophoner",
+     "1.0.0"
+    ],
+    [
+     "MASTERPANEL.OpenDesktopAuthenticator",
+     "Open Desktop Authenticator",
+     "1.5.1"
+    ],
+    [
+     "NyxiYT.YTDownloadManager",
+     "YT Download Manager",
+     "1.9.0"
+    ],
+    [
+     "nzbfast.nzbfast",
+     "nzbfast",
+     "1.11.0"
+    ],
+    [
+     "PantoYT.termwall",
+     "termwall",
+     "3.0.2"
+    ],
+    [
+     "PwrDrvr.PwrAgent",
+     "PwrAgent",
+     "1.5.1"
+    ],
+    [
+     "Rel0adediso.Kvieta",
+     "Kvieta",
+     "1.0.0"
+    ],
+    [
+     "SculptForge.SculptForge",
+     "SculptForge",
+     "0.14.8"
+    ],
+    [
+     "ShlomyReshef.DeskBreak",
+     "Desk Break",
+     "0.2.2"
+    ],
+    [
+     "SrilalS.MeiliOps",
+     "MeiliOps",
+     "0.4.0"
+    ],
+    [
+     "ssnangua.ColorTxt",
+     "彩读",
+     "3.8.14"
+    ],
+    [
+     "suxiaoshao.Gupi",
+     "Gupi",
+     "0.1.14"
+    ],
+    [
+     "TideDesk.TideDesk",
+     "TideDesk",
+     "0.1.0-alpha.18"
+    ],
+    [
+     "WinBoost.WinBoostPro11",
+     "WinBoost Pro 11",
+     "1.0.0"
+    ],
+    [
+     "yetone.Magpie.CLI",
+     "magpie CLI",
+     "0.1.5315"
+    ]
+   ]
+  },
   {
    "d": "2026-11-29",
    "p": [
@@ -2009,6 +2124,11 @@
    "2026-11-30",
    16587,
    202688
+  ],
+  [
+   "2026-12-01",
+   16608,
+   203369
   ]
  ]
 }
