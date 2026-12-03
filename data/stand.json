@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-01T22:23:37Z",
- "abgerufen": "2026-12-01T23:55:34Z",
- "pakete": 16608,
- "manifeste": 203369,
- "versionen": 72445,
- "kurznamen": 6168,
+ "stand": "2026-12-03T04:05:50Z",
+ "abgerufen": "2026-12-03T05:05:37Z",
+ "pakete": 16649,
+ "manifeste": 203910,
+ "versionen": 72578,
+ "kurznamen": 6190,
  "herausgeber": [
   [
    "Microsoft",
@@ -30,19 +30,19 @@
  "tags": [
   [
    "cli",
-   1040
+   1041
   ],
   [
    "ai",
-   802
+   810
   ],
   [
    "windows",
-   513
+   515
   ],
   [
    "web",
-   497
+   498
   ],
   [
    "cross-platform",
@@ -50,55 +50,55 @@
   ],
   [
    "llm",
-   455
+   462
   ],
   [
    "browser",
-   450
+   451
   ],
   [
    "rust",
-   398
+   399
   ],
   [
    "video",
-   382
+   385
   ],
   [
    "audio",
-   377
+   379
   ],
   [
    "terminal",
-   372
+   376
+  ],
+  [
+   "programming",
+   359
   ],
   [
    "editor",
-   357
+   358
   ],
   [
    "web-browser",
    357
   ],
   [
-   "programming",
-   356
-  ],
-  [
    "agent",
-   343
+   346
   ],
   [
    "large-language-model",
-   340
+   342
+  ],
+  [
+   "developer-tools",
+   339
   ],
   [
    "foss",
    339
-  ],
-  [
-   "developer-tools",
-   337
   ],
   [
    "java",
@@ -106,7 +106,7 @@
   ],
   [
    "electron",
-   328
+   329
   ]
  ],
  "auswahl": {
@@ -115,7 +115,7 @@
    "n": "Mozilla Firefox (en-US)"
   },
   "Google.Chrome": {
-   "v": "158.0.8127.89",
+   "v": "158.0.8127.108",
    "n": "Google Chrome"
   },
   "Brave.Brave": {
@@ -123,7 +123,7 @@
    "n": "Brave"
   },
   "Vivaldi.Vivaldi": {
-   "v": "8.3.4191.47",
+   "v": "8.3.4191.52",
    "n": "Vivaldi"
   },
   "Zen-Team.Zen-Browser": {
@@ -139,11 +139,11 @@
    "n": "Microsoft Edge"
   },
   "Microsoft.VisualStudioCode": {
-   "v": "1.148.0",
+   "v": "1.149.0",
    "n": "Microsoft Visual Studio Code"
   },
   "ZedIndustries.Zed": {
-   "v": "1.30.2",
+   "v": "1.31.0",
    "n": "Zed"
   },
   "Microsoft.VisualStudio.2022.Community": {
@@ -183,7 +183,7 @@
    "n": "PowerShell"
   },
   "JanDeDobbeleer.OhMyPosh": {
-   "v": "33.4.1",
+   "v": "33.4.2",
    "n": "Oh My Posh"
   },
   "Starship.Starship": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.39.2",
+   "v": "12.39.4",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -539,7 +539,7 @@
    "n": "Claude"
   },
   "Anthropic.ClaudeCode": {
-   "v": "2.1.333",
+   "v": "2.1.334",
    "n": "Claude Code"
   }
  },
@@ -553,6 +553,216 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-03",
+   "p": [
+    [
+     "arvindell.SessionGraph",
+     "SessionGraph",
+     "1.0.34"
+    ],
+    [
+     "Awizz.Shelduck",
+     "Shelduck",
+     "3.1.0"
+    ],
+    [
+     "Bentian.ERPBridge",
+     "Bentian Agent",
+     "0.3.5"
+    ],
+    [
+     "Bialet.Bialet",
+     "Bialet",
+     "1.3.2"
+    ],
+    [
+     "CassetteCat.CassetteCat",
+     "CassetteCat",
+     "1.0.4"
+    ],
+    [
+     "chad3814.ZenvikGUI",
+     "Zenvik",
+     "1.3.2"
+    ],
+    [
+     "CleverCat.CleverCoder",
+     "CleverCoder",
+     "1.7.2006"
+    ],
+    [
+     "Colitu.Colitu",
+     "Colitu VPN",
+     "2.9.6"
+    ],
+    [
+     "DataNovum.DiskSaver",
+     "DiskSaver",
+     "1.2.0"
+    ],
+    [
+     "Deckloud.Deckloud",
+     "Deckloud",
+     "0.9.47"
+    ],
+    [
+     "dkrasiev.Worldkeeper",
+     "Worldkeeper",
+     "0.1.0"
+    ],
+    [
+     "Gonix.Gonix",
+     "Gonix",
+     "1.0.1"
+    ],
+    [
+     "Groeneveld-BEKA.PC-GINA.BreakAlube",
+     "PC-GINA BreakAlube",
+     "1.0.1.5"
+    ],
+    [
+     "hazeliscoding.XIVVault",
+     "XIV Vault",
+     "1.0.0"
+    ],
+    [
+     "HUA503.mcprism",
+     "mcprism",
+     "0.43.69"
+    ],
+    [
+     "Jackharvest.ShapeCraft",
+     "ShapeCraft",
+     "0.13.17"
+    ],
+    [
+     "JaroslavSafar.BrowserGammaFix",
+     "Browser Gamma Fix",
+     "0.7.2"
+    ],
+    [
+     "JimLiu.BaoCut.CUDA",
+     "BaoCut (CUDA)",
+     "3.21.2-build.104"
+    ],
+    [
+     "Konjugate.Konjugate",
+     "Konjugate",
+     "1.1.5"
+    ],
+    [
+     "Licoy.Huncrow",
+     "Huncrow",
+     "0.1.0"
+    ],
+    [
+     "lilcham1.Encore",
+     "Encore for YouTube Music",
+     "0.3.7"
+    ],
+    [
+     "Loafer19.Vivi",
+     "Vivi",
+     "0.16.7"
+    ],
+    [
+     "Magiksoft.AiderDesk",
+     "AiderDesk",
+     "0.94.0"
+    ],
+    [
+     "MahanImanian.TunRay",
+     "TunRay",
+     "0.2.5"
+    ],
+    [
+     "MikaelWeiss.Strive",
+     "Strive",
+     "0.1.2"
+    ],
+    [
+     "NewGenerationAcademy.NGADesktop",
+     "NGA Desktop",
+     "0.2.1"
+    ],
+    [
+     "Nuclr.Commander",
+     "Nuclr Commander",
+     "1.0.94"
+    ],
+    [
+     "OpenAEC.OpenPDFStudio",
+     "Open PDF Studio",
+     "2026.49.1"
+    ],
+    [
+     "ProducerDK.PluginRack",
+     "dk PLUG-IN-RACK",
+     "1.1.7"
+    ],
+    [
+     "rulssss.CloudCostTree",
+     "CloudCostTree",
+     "0.2.32"
+    ],
+    [
+     "ScottSloan.Bili23Downloader",
+     "Bili23 Downloader",
+     "2.20.0"
+    ],
+    [
+     "Sigstore.RekorCLI",
+     "rekor-cli",
+     "1.5.5"
+    ],
+    [
+     "sstraus.TUICommander",
+     "TUICommander",
+     "2.1.2"
+    ],
+    [
+     "SubZeroDev.HotCorners.Preview",
+     "Hot Corners (Preview)",
+     "1.0.0-preview.3"
+    ],
+    [
+     "Thinkery.LeanCTX",
+     "LeanCTX",
+     "3.12.11"
+    ],
+    [
+     "Tracer-Cloud.OpenSRE",
+     "OpenSRE",
+     "0.1.2026.12.2"
+    ],
+    [
+     "VaporEx.SyncTa",
+     "SyncTa",
+     "0.3.1"
+    ],
+    [
+     "VladyslavFedoniuk.BackupKit",
+     "BackupKit",
+     "2026.10.1"
+    ],
+    [
+     "WaveApp.Reelloft",
+     "Reelloft",
+     "0.2.2"
+    ],
+    [
+     "wesmar.WSA-Next",
+     "WSA-Next",
+     "0.1.9"
+    ],
+    [
+     "zenineasa.Konjugate",
+     "Konjugate",
+     "2.2.0"
+    ]
+   ]
+  },
   {
    "d": "2026-12-01",
    "p": [
@@ -2129,6 +2339,11 @@
    "2026-12-01",
    16608,
    203369
+  ],
+  [
+   "2026-12-03",
+   16649,
+   203910
   ]
  ]
 }
