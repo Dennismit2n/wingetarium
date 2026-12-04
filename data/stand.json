@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-03T04:05:50Z",
- "abgerufen": "2026-12-03T05:05:37Z",
- "pakete": 16649,
- "manifeste": 203910,
- "versionen": 72578,
- "kurznamen": 6190,
+ "stand": "2026-12-04T05:04:03Z",
+ "abgerufen": "2026-12-04T05:59:12Z",
+ "pakete": 16665,
+ "manifeste": 204431,
+ "versionen": 72724,
+ "kurznamen": 6202,
  "herausgeber": [
   [
    "Microsoft",
@@ -30,15 +30,15 @@
  "tags": [
   [
    "cli",
-   1041
+   1043
   ],
   [
    "ai",
-   810
+   811
   ],
   [
    "windows",
-   515
+   516
   ],
   [
    "web",
@@ -58,7 +58,7 @@
   ],
   [
    "rust",
-   399
+   400
   ],
   [
    "video",
@@ -70,7 +70,7 @@
   ],
   [
    "terminal",
-   376
+   378
   ],
   [
    "programming",
@@ -111,7 +111,7 @@
  ],
  "auswahl": {
   "Mozilla.Firefox": {
-   "v": "160.0.1",
+   "v": "161.0.1",
    "n": "Mozilla Firefox (en-US)"
   },
   "Google.Chrome": {
@@ -119,7 +119,7 @@
    "n": "Google Chrome"
   },
   "Brave.Brave": {
-   "v": "158.1.100.58",
+   "v": "158.1.100.62",
    "n": "Brave"
   },
   "Vivaldi.Vivaldi": {
@@ -259,7 +259,7 @@
    "n": "Git"
   },
   "GitHub.cli": {
-   "v": "2.106.0",
+   "v": "2.106.1",
    "n": "GitHub CLI"
   },
   "GitHub.GitHubDesktop": {
@@ -323,7 +323,7 @@
    "n": "TIDAL"
   },
   "Spotify.Spotify": {
-   "v": "1.3.11.2657.gab535a3f4acc",
+   "v": "1.3.12.2781.g1dd5c2566d12",
    "n": "Spotify"
   },
   "th-ch.YouTubeMusic": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.39.4",
+   "v": "12.39.5",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -535,7 +535,7 @@
    "n": "Zoom Workplace"
   },
   "Anthropic.Claude": {
-   "v": "6.28899.6",
+   "v": "18.19841.1",
    "n": "Claude"
   },
   "Anthropic.ClaudeCode": {
@@ -553,6 +553,96 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-04",
+   "p": [
+    [
+     "ALMARFELD.FolderWatch",
+     "FolderWatch",
+     "1.1.1"
+    ],
+    [
+     "Avarwand.AGm",
+     "AGm",
+     "1.5.3.1"
+    ],
+    [
+     "Avestura.JTray",
+     "Jalali Tray",
+     "0.0.4"
+    ],
+    [
+     "AYAMIM.AwaCut",
+     "AwaCut",
+     "1.0.8"
+    ],
+    [
+     "ColbyTimm.Alchemist",
+     "Alchemist",
+     "0.3.2"
+    ],
+    [
+     "FusionCloud.FusionCloud",
+     "FusionCloud",
+     "0.4.32"
+    ],
+    [
+     "GallitoMZ.CapsNotify",
+     "Caps Notify",
+     "0.1.5"
+    ],
+    [
+     "ivanxfernandez.AppleMusicScrobbler",
+     "Apple Music Scrobbler",
+     "1.7.0"
+    ],
+    [
+     "LukeWeaver.sshc",
+     "sshc",
+     "0.7.0"
+    ],
+    [
+     "M5Dev.OpenROM",
+     "OpenROM",
+     "3.8.0"
+    ],
+    [
+     "MohammedMostafa.HAUL",
+     "HAUL",
+     "0.2.4"
+    ],
+    [
+     "Paryx.RobloxManager",
+     "Roblox Manager",
+     "2.8.2"
+    ],
+    [
+     "SEDIS.SENTIL",
+     "SENTIL",
+     "0.3.1"
+    ],
+    [
+     "Stride.Launcher",
+     "Stride Launcher",
+     "6.0.9"
+    ],
+    [
+     "TMHSDigital.WindowsAutoclicker",
+     "Windows Autoclicker",
+     "1.5.0"
+    ],
+    [
+     "tomcoolpxl.cash",
+     "cash",
+     "2.5.3"
+    ],
+    [
+     "YagoLagrottiBracco.EnvRune",
+     "EnvRune",
+     "1.1.0"
+    ]
+   ]
+  },
   {
    "d": "2026-12-03",
    "p": [
@@ -2344,6 +2434,11 @@
    "2026-12-03",
    16649,
    203910
+  ],
+  [
+   "2026-12-04",
+   16665,
+   204431
   ]
  ]
 }
