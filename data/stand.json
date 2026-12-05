@@ -1,14 +1,14 @@
 {
- "stand": "2026-12-04T05:04:03Z",
- "abgerufen": "2026-12-04T05:59:12Z",
- "pakete": 16665,
- "manifeste": 204431,
- "versionen": 72724,
- "kurznamen": 6202,
+ "stand": "2026-12-05T13:32:59Z",
+ "abgerufen": "2026-12-05T14:25:40Z",
+ "pakete": 16690,
+ "manifeste": 204963,
+ "versionen": 72906,
+ "kurznamen": 6220,
  "herausgeber": [
   [
    "Microsoft",
-   465
+   464
   ],
   [
    "Mozilla",
@@ -30,15 +30,15 @@
  "tags": [
   [
    "cli",
-   1043
+   1047
   ],
   [
    "ai",
-   811
+   813
   ],
   [
    "windows",
-   516
+   517
   ],
   [
    "web",
@@ -58,19 +58,19 @@
   ],
   [
    "rust",
-   400
+   401
   ],
   [
    "video",
    385
   ],
   [
-   "audio",
-   379
+   "terminal",
+   380
   ],
   [
-   "terminal",
-   378
+   "audio",
+   379
   ],
   [
    "programming",
@@ -82,7 +82,7 @@
   ],
   [
    "web-browser",
-   357
+   358
   ],
   [
    "agent",
@@ -94,7 +94,7 @@
   ],
   [
    "developer-tools",
-   339
+   340
   ],
   [
    "foss",
@@ -106,7 +106,7 @@
   ],
   [
    "electron",
-   329
+   328
   ]
  ],
  "auswahl": {
@@ -263,7 +263,7 @@
    "n": "GitHub CLI"
   },
   "GitHub.GitHubDesktop": {
-   "v": "3.7.1",
+   "v": "3.7.2",
    "n": "GitHub Desktop"
   },
   "TortoiseGit.TortoiseGit": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.39.5",
+   "v": "12.39.6",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -515,7 +515,7 @@
    "n": "Joplin"
   },
   "Notion.Notion": {
-   "v": "7.46.0",
+   "v": "7.46.1",
    "n": "Notion"
   },
   "Qalculate.Qalculate": {
@@ -527,7 +527,7 @@
    "n": "Mozilla Thunderbird (en-US)"
   },
   "Telegram.TelegramDesktop": {
-   "v": "7.4.7",
+   "v": "7.5.1",
    "n": "Telegram Desktop"
   },
   "Zoom.Zoom": {
@@ -553,6 +553,151 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-05",
+   "p": [
+    [
+     "Aureliolo.SteamGauge",
+     "SteamGauge",
+     "0.4.3"
+    ],
+    [
+     "Bitpainter75.FerrumPix",
+     "FerrumPix",
+     "0.9.96-1"
+    ],
+    [
+     "chad3814.Zenvik",
+     "zenvik",
+     "1.3.2"
+    ],
+    [
+     "Contraband.SpotGlow",
+     "spotglow",
+     "0.1.0"
+    ],
+    [
+     "danyblitz-bit.PdfMetaClean",
+     "PDF MetaClean",
+     "1.0.1"
+    ],
+    [
+     "danyblitz-bit.PhotoMetaClean",
+     "Photo MetaClean",
+     "1.1.0"
+    ],
+    [
+     "danyblitz-bit.SiteAuditor",
+     "SiteAuditor",
+     "1.0.0"
+    ],
+    [
+     "Dcouple.Grain",
+     "Grain",
+     "0.4.0"
+    ],
+    [
+     "dialga-cmd.LucidGrasp",
+     "LucidGrasp",
+     "1.3.0"
+    ],
+    [
+     "dumkin.k10s",
+     "k10s",
+     "0.1.1"
+    ],
+    [
+     "Hushayo.PretClient",
+     "PretClient",
+     "2.2.22"
+    ],
+    [
+     "JollyJive.NexPinger",
+     "NexPinger",
+     "1.5.0"
+    ],
+    [
+     "juddisjudd.bawkterm",
+     "bawkterm",
+     "0.9.4"
+    ],
+    [
+     "jvz-devx.encore-yt",
+     "Encore",
+     "0.2.0-alpha.1"
+    ],
+    [
+     "KivoraDigital.wspace",
+     "wspace",
+     "0.2.4"
+    ],
+    [
+     "Loomd.Loom",
+     "Loom",
+     "0.7.12"
+    ],
+    [
+     "LovelessCodes.StoryForge",
+     "Story Forge",
+     "2.0.11"
+    ],
+    [
+     "MintStacks.MintMate",
+     "MintMate",
+     "2.2.4"
+    ],
+    [
+     "MONTINA-Ops.ScreenLightingControl",
+     "Screen Lighting Control",
+     "1.5.4"
+    ],
+    [
+     "PHUICMT.Hakari",
+     "Hakari",
+     "0.9.8"
+    ],
+    [
+     "PTV.Vistro.2026",
+     "PTV Vistro",
+     "2027.00-01"
+    ],
+    [
+     "PTV.Visum.2026",
+     "PTV Visum",
+     "2027.00-02"
+    ],
+    [
+     "Secoolioo.ClipboardManager",
+     "Clipboard Manager",
+     "0.10.2"
+    ],
+    [
+     "So2K.UltraExplorer.Beta",
+     "UltraExplorer (Beta)",
+     "1.3.0-beta.3"
+    ],
+    [
+     "Tavric.Harbor",
+     "Harbor",
+     "0.7.2"
+    ],
+    [
+     "tejas20.TokenFuel",
+     "TokenFuel",
+     "0.2.0"
+    ],
+    [
+     "VladyslavFedoniuk.FTPie",
+     "FTPie",
+     "2026.10.1"
+    ],
+    [
+     "WilhelmHappe.PDFlight",
+     "PDFlight",
+     "1.2.0"
+    ]
+   ]
+  },
   {
    "d": "2026-12-04",
    "p": [
@@ -2439,6 +2584,11 @@
    "2026-12-04",
    16665,
    204431
+  ],
+  [
+   "2026-12-05",
+   16690,
+   204963
   ]
  ]
 }
