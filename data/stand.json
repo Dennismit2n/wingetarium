@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-05T13:32:59Z",
- "abgerufen": "2026-12-05T14:25:40Z",
- "pakete": 16690,
- "manifeste": 204963,
- "versionen": 72906,
- "kurznamen": 6220,
+ "stand": "2026-12-06T13:08:58Z",
+ "abgerufen": "2026-12-06T14:27:35Z",
+ "pakete": 16706,
+ "manifeste": 205397,
+ "versionen": 72974,
+ "kurznamen": 6237,
  "herausgeber": [
   [
    "Microsoft",
@@ -30,11 +30,11 @@
  "tags": [
   [
    "cli",
-   1047
+   1049
   ],
   [
    "ai",
-   813
+   816
   ],
   [
    "windows",
@@ -50,7 +50,7 @@
   ],
   [
    "llm",
-   462
+   463
   ],
   [
    "browser",
@@ -58,15 +58,15 @@
   ],
   [
    "rust",
-   401
+   402
   ],
   [
    "video",
-   385
+   386
   ],
   [
    "terminal",
-   380
+   382
   ],
   [
    "audio",
@@ -86,15 +86,15 @@
   ],
   [
    "agent",
-   346
+   347
+  ],
+  [
+   "developer-tools",
+   342
   ],
   [
    "large-language-model",
    342
-  ],
-  [
-   "developer-tools",
-   340
   ],
   [
    "foss",
@@ -127,7 +127,7 @@
    "n": "Vivaldi"
   },
   "Zen-Team.Zen-Browser": {
-   "v": "1.25b",
+   "v": "1.25.1b",
    "n": "Zen Browser"
   },
   "LibreWolf.LibreWolf": {
@@ -347,7 +347,7 @@
    "n": "OBS Studio"
   },
   "yt-dlp.yt-dlp": {
-   "v": "2026.11.23",
+   "v": "2026.12.06",
    "n": "yt-dlp"
   },
   "GIMP.GIMP": {
@@ -553,6 +553,116 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-06",
+   "p": [
+    [
+     "ais7896-hue.KyteView",
+     "KyteView",
+     "1.5.3"
+    ],
+    [
+     "cfmleditor.clif",
+     "clif",
+     "0.6.0"
+    ],
+    [
+     "DerellLicht.WBigCalc",
+     "WBigCalc",
+     "6.12"
+    ],
+    [
+     "DiffusionStudio.Editor",
+     "Diffusion Studio",
+     "0.209.0"
+    ],
+    [
+     "JulienBlanchon.Xivly",
+     "Xivly",
+     "0.5.0"
+    ],
+    [
+     "LeeorNahum.Diffscroll",
+     "Diffscroll",
+     "1.5.1"
+    ],
+    [
+     "lode.LEM10",
+     "Lode Ergometry Manager 10",
+     "10.16.3.0"
+    ],
+    [
+     "Lucanepa.OpenBeach",
+     "OpenBeach",
+     "26.11.0"
+    ],
+    [
+     "Mopra.Horadric",
+     "Horadric",
+     "0.16.0"
+    ],
+    [
+     "NetSecWall.NetSecWall",
+     "NetSecWall",
+     "1.2.1"
+    ],
+    [
+     "NeuroSquad.NeuroSquad",
+     "NeuroSquad",
+     "0.1.281"
+    ],
+    [
+     "ProjectTeamForYou.WindowLayout",
+     "WindowLayout",
+     "1.14.0"
+    ],
+    [
+     "REINTERSCT.morris",
+     "morris",
+     "2.0.0"
+    ],
+    [
+     "SlimeSS.SlimeSS",
+     "SlimeSS",
+     "1.1.0"
+    ],
+    [
+     "Snipocket.Snipocket",
+     "Snipocket",
+     "1.1.1"
+    ],
+    [
+     "SudoRahman.UltraExplorer",
+     "Ultra Explorer",
+     "1.0.4"
+    ],
+    [
+     "Tented.Tented",
+     "Tented",
+     "0.2.0"
+    ],
+    [
+     "tingtmu.MeowTab",
+     "MeowTab",
+     "0.1.0"
+    ],
+    [
+     "Whiparc.CLI",
+     "Whiparc CLI",
+     "0.1.12"
+    ],
+    [
+     "YanicShikokot.FieldInspectPro",
+     "FieldInspect Pro",
+     "1.8.8"
+    ],
+    [
+     "ZWSOFT.ZWCAD.2026.fr",
+     "ZWCAD 2026 (Français)",
+     "26.30.0.20272"
+    ]
+   ]
+  },
   {
    "d": "2026-12-05",
    "p": [
@@ -2589,6 +2699,11 @@
    "2026-12-05",
    16690,
    204963
+  ],
+  [
+   "2026-12-06",
+   16706,
+   205397
   ]
  ]
 }
