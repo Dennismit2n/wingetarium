@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-06T13:08:58Z",
- "abgerufen": "2026-12-06T14:27:35Z",
- "pakete": 16706,
- "manifeste": 205397,
- "versionen": 72974,
- "kurznamen": 6237,
+ "stand": "2026-12-07T15:56:16Z",
+ "abgerufen": "2026-12-07T17:04:18Z",
+ "pakete": 16752,
+ "manifeste": 205853,
+ "versionen": 73094,
+ "kurznamen": 6256,
  "herausgeber": [
   [
    "Microsoft",
@@ -30,15 +30,15 @@
  "tags": [
   [
    "cli",
-   1049
+   1051
   ],
   [
    "ai",
-   816
+   827
   ],
   [
    "windows",
-   517
+   518
   ],
   [
    "web",
@@ -50,7 +50,7 @@
   ],
   [
    "llm",
-   463
+   470
   ],
   [
    "browser",
@@ -58,15 +58,15 @@
   ],
   [
    "rust",
-   402
+   403
   ],
   [
    "video",
-   386
+   387
   ],
   [
    "terminal",
-   382
+   383
   ],
   [
    "audio",
@@ -86,15 +86,15 @@
   ],
   [
    "agent",
-   347
+   352
   ],
   [
    "developer-tools",
-   342
+   344
   ],
   [
    "large-language-model",
-   342
+   343
   ],
   [
    "foss",
@@ -106,7 +106,7 @@
   ],
   [
    "electron",
-   328
+   329
   ]
  ],
  "auswahl": {
@@ -187,7 +187,7 @@
    "n": "Oh My Posh"
   },
   "Starship.Starship": {
-   "v": "1.27.0",
+   "v": "1.28.0",
    "n": "starship"
   },
   "Microsoft.PowerToys": {
@@ -247,7 +247,7 @@
    "n": "Podman Desktop"
   },
   "Docker.DockerDesktop": {
-   "v": "4.101.0",
+   "v": "4.102.0",
    "n": "Docker Desktop"
   },
   "Oracle.VirtualBox": {
@@ -255,7 +255,7 @@
    "n": "Oracle VirtualBox"
   },
   "Git.Git": {
-   "v": "2.56.1",
+   "v": "2.56.1.2",
    "n": "Git"
   },
   "GitHub.cli": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.39.6",
+   "v": "12.40.0",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -553,6 +553,251 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-07",
+   "p": [
+    [
+     "520jiyue.RufeShell",
+     "RufeShell",
+     "1.3.3"
+    ],
+    [
+     "Aenvo.MuseLink",
+     "MuseLink",
+     "0.5.6"
+    ],
+    [
+     "ALMARFELD.CSVDoctor",
+     "CSV Doctor",
+     "1.0.0"
+    ],
+    [
+     "Avinashkumar8694.FabrixlyCamSharing",
+     "Fabrixly Cam Sharing",
+     "1.0.0"
+    ],
+    [
+     "Avinashkumar8694.ZeroMDroid",
+     "ZeroMDroid",
+     "1.3.2"
+    ],
+    [
+     "BURSUsofts.BURSUlink",
+     "BURSUlink",
+     "1.2.3"
+    ],
+    [
+     "doyuli.Sotto",
+     "Sotto",
+     "0.3.9"
+    ],
+    [
+     "fwilhe2.Grind",
+     "grind",
+     "0.5.1"
+    ],
+    [
+     "gary23w.Hodometer",
+     "Hodometer",
+     "1.3.0"
+    ],
+    [
+     "HaseebKhalid1507.SynapsCLI",
+     "SynapsCLI",
+     "0.13.0"
+    ],
+    [
+     "HirannU.VideoLab",
+     "Video Lab",
+     "2.5.0"
+    ],
+    [
+     "Hiynet.AstralParty.Toys",
+     "AstralParty.Toys",
+     "2.5.5"
+    ],
+    [
+     "JeremiahC27.Autotype",
+     "Autotype",
+     "1.5.0"
+    ],
+    [
+     "Kangentic.Kangentic",
+     "Kangentic",
+     "0.55.0"
+    ],
+    [
+     "KROU4.PS5CameraDriver",
+     "PS5 HD Camera",
+     "1.2.10"
+    ],
+    [
+     "MartianAcademy.OlympusCoder",
+     "Olympus Coder",
+     "0.3.13"
+    ],
+    [
+     "MatrixAxon.Axon",
+     "Axon",
+     "0.3.1"
+    ],
+    [
+     "MatrixAxon.AxonServer",
+     "Axon Server",
+     "0.3.1"
+    ],
+    [
+     "MicroGlow.MicroGlowRelay",
+     "MicroGlow Relay",
+     "1.6"
+    ],
+    [
+     "Nuphos.Nuphos",
+     "Nuphos",
+     "0.156.1"
+    ],
+    [
+     "PavloRybchenko.PakkoCLI",
+     "Pakko CLI",
+     "1.7.2"
+    ],
+    [
+     "PayMaster.SnipMarker",
+     "Snip Marker",
+     "1.1.16.45"
+    ],
+    [
+     "piyawaterrors.GaeKai",
+     "GaeKai",
+     "1.0.1"
+    ],
+    [
+     "pokanop.nostromo",
+     "nostromo",
+     "0.14.2"
+    ],
+    [
+     "printfapp.TextPin",
+     "TextPin",
+     "0.1.7"
+    ],
+    [
+     "Qisuk.ShortCutTool",
+     "ShortCut Tool",
+     "1.1.0"
+    ],
+    [
+     "RALIST.WriterStudio",
+     "Writer Studio",
+     "1.42.0"
+    ],
+    [
+     "rlucio01.WhisperApp",
+     "whisper_app",
+     "0.4.18"
+    ],
+    [
+     "sanny32.OpenUaExplorer",
+     "Open UaExplorer",
+     "1.0.2"
+    ],
+    [
+     "sardilac.TaskbarPanels",
+     "Taskbar Panels",
+     "1.6.2"
+    ],
+    [
+     "Scrapybara.Capy",
+     "Capy",
+     "0.11.0"
+    ],
+    [
+     "ShadiAlrashoodi.Booth",
+     "Booth",
+     "1.0.0"
+    ],
+    [
+     "shinycake.Quill",
+     "Quill",
+     "2026.1205.7171"
+    ],
+    [
+     "skulitom.Anode",
+     "Anode",
+     "0.11.5"
+    ],
+    [
+     "SquareBow.Orfeo",
+     "Orfeo",
+     "1.8.3"
+    ],
+    [
+     "Stiven-Gjekaj.BurnoutGUI",
+     "Burnout GUI",
+     "3.4.1"
+    ],
+    [
+     "Symfony.SymfonyCLI",
+     "Symfony CLI",
+     "5.23.0"
+    ],
+    [
+     "TarasMazepa.Stax",
+     "Stax",
+     "0.11.14"
+    ],
+    [
+     "thecont1.srvm",
+     "srvm",
+     "0.1.3"
+    ],
+    [
+     "TortoTech.Torto",
+     "Torto",
+     "0.10.0"
+    ],
+    [
+     "Tu2525.OpenCrosshair",
+     "OpenCrosshair",
+     "0.5.6"
+    ],
+    [
+     "TylerHats.SyncCrest",
+     "SyncCrest",
+     "1.3.0"
+    ],
+    [
+     "UweSieber.DeviceCleanupTool",
+     "Device Cleanup Tool",
+     "1.5.1"
+    ],
+    [
+     "ValentinSoftware.GeoTSOL.2027",
+     "GeoTSOL 2027",
+     "GeoTSOL 2027"
+    ],
+    [
+     "ValentinSoftware.PVSOL.Premium.2027",
+     "PVSOL premium 2027",
+     "2027.2"
+    ],
+    [
+     "w01fb0ss.PiBot",
+     "Pi Bot",
+     "0.1.3"
+    ],
+    [
+     "wellstsai.Yobi",
+     "Yobi",
+     "1.15.0"
+    ],
+    [
+     "wzy-777.Mivara",
+     "Mivara 幻屏",
+     "0.13.0"
+    ]
+   ]
+  },
   {
    "d": "2026-12-06",
    "p": [
@@ -2704,6 +2949,11 @@
    "2026-12-06",
    16706,
    205397
+  ],
+  [
+   "2026-12-07",
+   16752,
+   205853
   ]
  ]
 }
