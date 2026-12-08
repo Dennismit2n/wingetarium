@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-07T15:56:16Z",
- "abgerufen": "2026-12-07T17:04:18Z",
- "pakete": 16752,
- "manifeste": 205853,
- "versionen": 73094,
- "kurznamen": 6256,
+ "stand": "2026-12-08T14:59:46Z",
+ "abgerufen": "2026-12-08T16:46:49Z",
+ "pakete": 16823,
+ "manifeste": 206305,
+ "versionen": 73211,
+ "kurznamen": 6275,
  "herausgeber": [
   [
    "Microsoft",
@@ -30,27 +30,27 @@
  "tags": [
   [
    "cli",
-   1051
+   1054
   ],
   [
    "ai",
-   827
+   846
   ],
   [
    "windows",
-   518
+   519
   ],
   [
    "web",
    498
   ],
   [
-   "cross-platform",
-   476
+   "llm",
+   479
   ],
   [
-   "llm",
-   470
+   "cross-platform",
+   478
   ],
   [
    "browser",
@@ -58,22 +58,26 @@
   ],
   [
    "rust",
-   403
+   404
   ],
   [
    "video",
-   387
+   391
   ],
   [
    "terminal",
-   383
+   390
   ],
   [
    "audio",
-   379
+   383
   ],
   [
    "programming",
+   361
+  ],
+  [
+   "agent",
    359
   ],
   [
@@ -85,16 +89,12 @@
    358
   ],
   [
-   "agent",
-   352
-  ],
-  [
    "developer-tools",
-   344
+   346
   ],
   [
    "large-language-model",
-   343
+   346
   ],
   [
    "foss",
@@ -102,7 +102,7 @@
   ],
   [
    "java",
-   330
+   331
   ],
   [
    "electron",
@@ -131,7 +131,7 @@
    "n": "Zen Browser"
   },
   "LibreWolf.LibreWolf": {
-   "v": "161.0-1",
+   "v": "161.0.1-1",
    "n": "LibreWolf"
   },
   "Microsoft.Edge": {
@@ -295,7 +295,7 @@
    "n": "WinDirStat"
   },
   "Syncthing.Syncthing": {
-   "v": "2.1.7",
+   "v": "2.2.0",
    "n": "Syncthing"
   },
   "Nextcloud.NextcloudDesktop": {
@@ -395,7 +395,7 @@
    "n": "Ubisoft Connect"
   },
   "Discord.Discord": {
-   "v": "1.0.9271",
+   "v": "1.0.9272",
    "n": "Discord"
   },
   "Nvidia.GeForceNow": {
@@ -455,7 +455,7 @@
    "n": "Rufus"
   },
   "Balena.Etcher": {
-   "v": "2.1.9",
+   "v": "2.1.12",
    "n": "balenaEtcher"
   },
   "WinSCP.WinSCP": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.40.0",
+   "v": "12.40.1",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -539,13 +539,13 @@
    "n": "Claude"
   },
   "Anthropic.ClaudeCode": {
-   "v": "2.1.334",
+   "v": "2.1.332",
    "n": "Claude Code"
   }
  },
  "fehlt": [],
  "grenzen": {
-  "treiber": 91,
+  "treiber": 92,
   "schriften": 23,
   "firefoxSprachen": 310,
   "anzeigetreiber": [],
@@ -553,6 +553,366 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-08",
+   "p": [
+    [
+     "2fa0.Xylring",
+     "Xylring",
+     "0.12.1"
+    ],
+    [
+     "7788dev.Panda",
+     "Panda",
+     "1.2.7"
+    ],
+    [
+     "abedegno.borland-reborn",
+     "Borland C++ 2.0 native compiler",
+     "0.2.0"
+    ],
+    [
+     "Alibaba.QwenAudioAgent",
+     "Qwen Audio Agent",
+     "2.2.0"
+    ],
+    [
+     "Bowerbird.Bowerbird",
+     "Bowerbird",
+     "1.0.0"
+    ],
+    [
+     "BtbN.FFmpeg.GPL.9.1",
+     "FFmpeg (GPL static variant, 9.1 release branch)",
+     "9.1-20261130"
+    ],
+    [
+     "BtbN.FFmpeg.LGPL.9.1",
+     "FFmpeg (LGPL static variant, 9.1 release branch)",
+     "9.1-20261130"
+    ],
+    [
+     "caelyreth.Incipit",
+     "Incipit",
+     "1.0.0-alpha.12"
+    ],
+    [
+     "cataWalter.Pinger",
+     "Pinger",
+     "0.52"
+    ],
+    [
+     "Catzoid.DevCatz",
+     "DevCatz",
+     "1.2.41"
+    ],
+    [
+     "chaosprint.asak",
+     "asak",
+     "0.5.1"
+    ],
+    [
+     "charles-lindecker.bloodborne-legendary-run",
+     "Bloodborne Legendary Run",
+     "3.4.1"
+    ],
+    [
+     "ChristosGalanopoulos.bicep-docs",
+     "bicep-docs",
+     "1.10.0"
+    ],
+    [
+     "ClearanceClarence.SpaceSharp",
+     "SpaceSharp",
+     "3.0.0"
+    ],
+    [
+     "code2rich.Rigdepot",
+     "Rigdepot",
+     "0.1.0"
+    ],
+    [
+     "CrackenReleased.BoarderlessMCP",
+     "Boarderless MCP",
+     "0.1.30"
+    ],
+    [
+     "DavidOndrej.Cloudroom",
+     "Cloudroom",
+     "193.0.0"
+    ],
+    [
+     "Deezer.Caupain",
+     "Caupain",
+     "1.11.2"
+    ],
+    [
+     "degoya.rCommander",
+     "rCommander",
+     "0.33.0"
+    ],
+    [
+     "DeskSprite.DeskSprite",
+     "DeskSprite",
+     "1.0.3"
+    ],
+    [
+     "devicedaw.Device",
+     "Device",
+     "0.5.0"
+    ],
+    [
+     "dofastted.RustTaskManager",
+     "Rust Task Manager",
+     "0.7.1"
+    ],
+    [
+     "dotcurt.deskcurt",
+     "deskcurt",
+     "0.1.0"
+    ],
+    [
+     "ealfarozi.ptb",
+     "ptb",
+     "0.4.1"
+    ],
+    [
+     "Easeware.DriverEasy",
+     "Driver Easy",
+     "7.3.4.7002"
+    ],
+    [
+     "efij.AgentDFIR",
+     "AgentDFIR",
+     "5.5.0"
+    ],
+    [
+     "ekoouu.KojooMail",
+     "Kojoo Mail",
+     "0.3.9"
+    ],
+    [
+     "epatels.CKOCRmyPDF",
+     "CK OCRmyPDF",
+     "1.0.17"
+    ],
+    [
+     "FineBytes.MagicFileRenamer",
+     "Magic File Renamer 8",
+     "8.1.5"
+    ],
+    [
+     "GarrettStimpson.Torflix",
+     "Torflix",
+     "0.31.1"
+    ],
+    [
+     "Glattziehen.Lazyfwd",
+     "lazyfwd",
+     "0.1.3"
+    ],
+    [
+     "hahwul.hwaro",
+     "hwaro",
+     "1.1.0"
+    ],
+    [
+     "IgorAlexandrov.Tabletist",
+     "Tabletist",
+     "0.10.0"
+    ],
+    [
+     "ihou.DiffCode",
+     "DiffCode",
+     "0.17.4"
+    ],
+    [
+     "jhtjernsmo.Fjord",
+     "Fjord",
+     "0.2.11"
+    ],
+    [
+     "Keshav-Madhav.Tidewall",
+     "Tidewall",
+     "1.6.2"
+    ],
+    [
+     "KevinOBytes.RemoteKu",
+     "RemoteKu",
+     "2.1.0"
+    ],
+    [
+     "kiri603.KiriReadest",
+     "KiriReadest",
+     "0.9.106"
+    ],
+    [
+     "Kortix.Kortix",
+     "Kortix",
+     "0.18.2"
+    ],
+    [
+     "Kortix.KortixCapture",
+     "Kortix Capture",
+     "0.18.2"
+    ],
+    [
+     "LeonBjorklund.Portside",
+     "Portside",
+     "1.0.2"
+    ],
+    [
+     "lingkongran.Pisper",
+     "Pisper",
+     "0.6.47"
+    ],
+    [
+     "marle3003.mokapi",
+     "Mokapi",
+     "0.62.0"
+    ],
+    [
+     "MatrixAxon.AxonTui",
+     "Axon TUI",
+     "0.3.1"
+    ],
+    [
+     "MichaelSolioz.Cometsnap",
+     "Cometsnap",
+     "1.7.1"
+    ],
+    [
+     "murongg.PicFlow",
+     "PicFlow",
+     "0.2.1"
+    ],
+    [
+     "nachr-x.nnStream",
+     "nnStream Host",
+     "0.2.3"
+    ],
+    [
+     "NASSalvage.NASSalvage",
+     "NAS Salvage",
+     "1.0.35"
+    ],
+    [
+     "NoclipSoftware.Moss",
+     "moss",
+     "0.1.0"
+    ],
+    [
+     "nouli-ai.nouli",
+     "Nouli",
+     "0.6.0"
+    ],
+    [
+     "Owlsort.Owlsort",
+     "Owlsort",
+     "1.0.14"
+    ],
+    [
+     "PassengerIDE.Passenger",
+     "Passenger",
+     "0.5.1"
+    ],
+    [
+     "peng2132.WaftMail",
+     "Waft",
+     "0.3.14"
+    ],
+    [
+     "rawmind.Titl",
+     "Titl",
+     "0.1.24"
+    ],
+    [
+     "RobbeVerhelst.Tsarr",
+     "Tsarr",
+     "2.16.6"
+    ],
+    [
+     "sabadia.dlm",
+     "dlm",
+     "0.9.1"
+    ],
+    [
+     "SAP.sap-iac",
+     "sap-iac",
+     "0.1.0"
+    ],
+    [
+     "sappho192.gn-text",
+     "gn-text",
+     "0.1.5"
+    ],
+    [
+     "smresponsibilities.diypets",
+     "DIYPets",
+     "0.4.2"
+    ],
+    [
+     "SPKC.NInferRTX4090",
+     "NInfer RTX 4090",
+     "0.1.19"
+    ],
+    [
+     "SplitNest.SplitNest",
+     "SplitNest",
+     "0.5.1"
+    ],
+    [
+     "StackTao.DropDrawer",
+     "DropDrawer",
+     "0.1.25"
+    ],
+    [
+     "ThinkAny.CodeAny",
+     "CodeAny",
+     "0.1.30"
+    ],
+    [
+     "TJCloud.Client",
+     "TJ Cloud Client",
+     "1.0.9"
+    ],
+    [
+     "TVRename.TVRename",
+     "TV Rename",
+     "5.3.2"
+    ],
+    [
+     "vriesdemichael.mm-mcp",
+     "mm-mcp",
+     "0.1.0"
+    ],
+    [
+     "Xopoko.mcpmount",
+     "mcpmount",
+     "0.3.1"
+    ],
+    [
+     "xtekky.g4f-go",
+     "g4f-go",
+     "9.1.1"
+    ],
+    [
+     "xtekky.g4f-rs",
+     "g4f-rs",
+     "9.2.2"
+    ],
+    [
+     "YvesLaurentCreton.CretSpec",
+     "CretSpec",
+     "0.8.1"
+    ],
+    [
+     "zfogg.ascii-chat",
+     "ascii-chat",
+     "0.16.118"
+    ]
+   ]
+  },
   {
    "d": "2026-12-07",
    "p": [
@@ -2954,6 +3314,11 @@
    "2026-12-07",
    16752,
    205853
+  ],
+  [
+   "2026-12-08",
+   16823,
+   206305
   ]
  ]
 }
