@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-08T14:59:46Z",
- "abgerufen": "2026-12-08T16:46:49Z",
- "pakete": 16823,
- "manifeste": 206305,
- "versionen": 73211,
- "kurznamen": 6275,
+ "stand": "2026-12-09T17:44:07Z",
+ "abgerufen": "2026-12-09T18:59:57Z",
+ "pakete": 16843,
+ "manifeste": 207038,
+ "versionen": 73373,
+ "kurznamen": 6289,
  "herausgeber": [
   [
    "Microsoft",
@@ -30,11 +30,11 @@
  "tags": [
   [
    "cli",
-   1054
+   1057
   ],
   [
    "ai",
-   846
+   849
   ],
   [
    "windows",
@@ -66,7 +66,7 @@
   ],
   [
    "terminal",
-   390
+   391
   ],
   [
    "audio",
@@ -78,11 +78,11 @@
   ],
   [
    "agent",
-   359
+   360
   ],
   [
    "editor",
-   358
+   359
   ],
   [
    "web-browser",
@@ -90,7 +90,7 @@
   ],
   [
    "developer-tools",
-   346
+   348
   ],
   [
    "large-language-model",
@@ -123,7 +123,7 @@
    "n": "Brave"
   },
   "Vivaldi.Vivaldi": {
-   "v": "8.3.4191.52",
+   "v": "8.3.4191.55",
    "n": "Vivaldi"
   },
   "Zen-Team.Zen-Browser": {
@@ -131,7 +131,7 @@
    "n": "Zen Browser"
   },
   "LibreWolf.LibreWolf": {
-   "v": "161.0.1-1",
+   "v": "162.0-1",
    "n": "LibreWolf"
   },
   "Microsoft.Edge": {
@@ -147,7 +147,7 @@
    "n": "Zed"
   },
   "Microsoft.VisualStudio.2022.Community": {
-   "v": "17.14.45",
+   "v": "17.14.46",
    "n": "Visual Studio Community 2022"
   },
   "JetBrains.Toolbox": {
@@ -179,7 +179,7 @@
    "n": "Windows Terminal"
   },
   "Microsoft.PowerShell": {
-   "v": "7.7.0.0",
+   "v": "7.7.1.0",
    "n": "PowerShell"
   },
   "JanDeDobbeleer.OhMyPosh": {
@@ -207,7 +207,7 @@
    "n": "Python 3.13"
   },
   "OpenJS.NodeJS.LTS": {
-   "v": "26.14.0",
+   "v": "26.15.0",
    "n": "Node.js (LTS)"
   },
   "Microsoft.DotNet.SDK.9": {
@@ -307,7 +307,7 @@
    "n": "VLC media player"
   },
   "clsid2.mpc-hc": {
-   "v": "2.8.5",
+   "v": "2.8.6",
    "n": "MPC-HC"
   },
   "mpv.net": {
@@ -323,7 +323,7 @@
    "n": "TIDAL"
   },
   "Spotify.Spotify": {
-   "v": "1.3.12.2781.g1dd5c2566d12",
+   "v": "1.3.13.2972.g6a2b09afd11e",
    "n": "Spotify"
   },
   "th-ch.YouTubeMusic": {
@@ -363,7 +363,7 @@
    "n": "Krita"
   },
   "BlenderFoundation.Blender": {
-   "v": "5.3.0",
+   "v": "5.3.1",
    "n": "blender"
   },
   "ShareX.ShareX": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.40.1",
+   "v": "12.40.2",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -523,11 +523,11 @@
    "n": "Qalculate!"
   },
   "Mozilla.Thunderbird": {
-   "v": "161.0",
+   "v": "162.0",
    "n": "Mozilla Thunderbird (en-US)"
   },
   "Telegram.TelegramDesktop": {
-   "v": "7.5.1",
+   "v": "7.5.2",
    "n": "Telegram Desktop"
   },
   "Zoom.Zoom": {
@@ -553,6 +553,111 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-09",
+   "p": [
+    [
+     "1broseidon.cymbal",
+     "cymbal",
+     "0.17.0"
+    ],
+    [
+     "Acer.AcerSense.ARM64",
+     "AcerSense (ARM64)",
+     "5.0.2068"
+    ],
+    [
+     "Acer.AcerSense.x64",
+     "AcerSense (x64)",
+     "5.0.2048"
+    ],
+    [
+     "anasedf.PimPid",
+     "PimPid",
+     "1.0.0"
+    ],
+    [
+     "Benfranklinms.Glint",
+     "Glint",
+     "0.2.0"
+    ],
+    [
+     "Der_Floh.VectorToCursor",
+     "VectorToCursor",
+     "1.0.0"
+    ],
+    [
+     "eyling.CarbonPaper",
+     "CarbonPaper",
+     "0.9.2"
+    ],
+    [
+     "GREG13-PRO.Pilaster",
+     "Pilaster",
+     "1.2.1"
+    ],
+    [
+     "GregorKrebs.NeoSSHWinManager",
+     "NeoSSHWinManager",
+     "1.7.2"
+    ],
+    [
+     "IFOKNR.FastbootStudio",
+     "Fastboot Studio",
+     "2.3.0"
+    ],
+    [
+     "JamesCupps.Slate",
+     "Slate",
+     "0.16.1"
+    ],
+    [
+     "JanOdegard.Folkomaten",
+     "Folkomaten",
+     "1.0.0"
+    ],
+    [
+     "jdkuk.AirGlass",
+     "AirGlass",
+     "1.0.6"
+    ],
+    [
+     "metinata.caffeinate",
+     "caffeinate",
+     "0.1.0"
+    ],
+    [
+     "SN7k.LiteBright",
+     "LiteBright",
+     "1.2.2"
+    ],
+    [
+     "SujithSoft.SConverter",
+     "S Converter",
+     "1.0.5"
+    ],
+    [
+     "TheChosenVictor.Limitbar",
+     "Limitbar",
+     "2.0.0"
+    ],
+    [
+     "UmbertoGiacobbi.UlanziDockVibeWare",
+     "UlanziDock VibeWare",
+     "0.1.0"
+    ],
+    [
+     "UmbertoGiacobbi.VoiceDucker",
+     "VoiceDucker",
+     "0.1.0"
+    ],
+    [
+     "Woran4ik.MinerSimulator",
+     "Miner Simulator",
+     "beta 2"
+    ]
+   ]
+  },
   {
    "d": "2026-12-08",
    "p": [
@@ -3319,6 +3424,11 @@
    "2026-12-08",
    16823,
    206305
+  ],
+  [
+   "2026-12-09",
+   16843,
+   207038
   ]
  ]
 }
