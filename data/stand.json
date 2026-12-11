@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-10T20:00:11Z",
- "abgerufen": "2026-12-10T20:55:55Z",
- "pakete": 16872,
- "manifeste": 207786,
- "versionen": 73543,
- "kurznamen": 6311,
+ "stand": "2026-12-11T20:46:27Z",
+ "abgerufen": "2026-12-11T21:59:53Z",
+ "pakete": 16883,
+ "manifeste": 208334,
+ "versionen": 73689,
+ "kurznamen": 6318,
  "herausgeber": [
   [
    "Microsoft",
@@ -30,15 +30,15 @@
  "tags": [
   [
    "cli",
-   1060
+   1063
   ],
   [
    "ai",
-   854
+   855
   ],
   [
    "windows",
-   521
+   522
   ],
   [
    "web",
@@ -90,7 +90,7 @@
   ],
   [
    "developer-tools",
-   350
+   351
   ],
   [
    "large-language-model",
@@ -167,7 +167,7 @@
    "n": "Neovim"
   },
   "GodotEngine.GodotEngine": {
-   "v": "4.7.2",
+   "v": "4.8",
    "n": "Godot Engine"
   },
   "GodotEngine.GodotEngine.Mono": {
@@ -191,7 +191,7 @@
    "n": "starship"
   },
   "Microsoft.PowerToys": {
-   "v": "0.102.3101",
+   "v": "0.102.3290",
    "n": "PowerToys"
   },
   "Microsoft.WSL": {
@@ -387,7 +387,7 @@
    "n": "GOG GALAXY"
   },
   "ElectronicArts.EADesktop": {
-   "v": "13.836.0.6349",
+   "v": "13.841.1.6356",
    "n": "EA app"
   },
   "Ubisoft.Connect": {
@@ -471,11 +471,11 @@
    "n": "Termius"
   },
   "Mobatek.MobaXterm": {
-   "v": "26.6.0.5560",
+   "v": "26.7.0.5580",
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.40.3",
+   "v": "12.40.4",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -527,7 +527,7 @@
    "n": "Mozilla Thunderbird (en-US)"
   },
   "Telegram.TelegramDesktop": {
-   "v": "7.5.2",
+   "v": "7.5.3",
    "n": "Telegram Desktop"
   },
   "Zoom.Zoom": {
@@ -535,11 +535,11 @@
    "n": "Zoom Workplace"
   },
   "Anthropic.Claude": {
-   "v": "18.57950.2",
+   "v": "19.9903.1",
    "n": "Claude"
   },
   "Anthropic.ClaudeCode": {
-   "v": "2.1.332",
+   "v": "2.1.341",
    "n": "Claude Code"
   }
  },
@@ -553,6 +553,66 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-11",
+   "p": [
+    [
+     "argoproj.gitops-promoter",
+     "gitops-promoter",
+     "0.45.0"
+    ],
+    [
+     "dreamtheater484.Featherweight",
+     "Featherweight",
+     "0.9.3"
+    ],
+    [
+     "Fleames.VoidPaste",
+     "VoidPaste CLI",
+     "0.4.1"
+    ],
+    [
+     "idawud.ShelfMD",
+     "ShelfMD",
+     "2.1.4"
+    ],
+    [
+     "LadsonDavid.Malveon",
+     "malveon",
+     "0.5.10"
+    ],
+    [
+     "LambdaBytes.Sping",
+     "sping",
+     "1.6.0"
+    ],
+    [
+     "nevaeh5379.HaejeokRisuai",
+     "HaejeokRisuai",
+     "0.0.7544"
+    ],
+    [
+     "Octelium.Octeliumctl",
+     "octeliumctl",
+     "0.44.0"
+    ],
+    [
+     "Pixion.Lumin.Cli",
+     "Lumin CLI",
+     "0.1.0"
+    ],
+    [
+     "Sterling.MaxCommander",
+     "Max Commander",
+     "0.9.11"
+    ],
+    [
+     "xeroz369.BKStudyDesk",
+     "BK Study Desk",
+     "1.2.4"
+    ]
+   ]
+  },
   {
    "d": "2026-12-10",
    "p": [
@@ -3584,6 +3644,11 @@
    "2026-12-10",
    16872,
    207786
+  ],
+  [
+   "2026-12-11",
+   16883,
+   208334
   ]
  ]
 }
