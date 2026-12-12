@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-11T20:46:27Z",
- "abgerufen": "2026-12-11T21:59:53Z",
- "pakete": 16883,
- "manifeste": 208334,
- "versionen": 73689,
- "kurznamen": 6318,
+ "stand": "2026-12-12T18:59:12Z",
+ "abgerufen": "2026-12-12T20:46:40Z",
+ "pakete": 16885,
+ "manifeste": 208671,
+ "versionen": 73778,
+ "kurznamen": 6321,
  "herausgeber": [
   [
    "Microsoft",
@@ -38,11 +38,11 @@
   ],
   [
    "windows",
-   522
+   523
   ],
   [
    "web",
-   498
+   497
   ],
   [
    "llm",
@@ -70,7 +70,7 @@
   ],
   [
    "audio",
-   386
+   387
   ],
   [
    "agent",
@@ -139,7 +139,7 @@
    "n": "Microsoft Edge"
   },
   "Microsoft.VisualStudioCode": {
-   "v": "1.149.0",
+   "v": "1.149.1",
    "n": "Microsoft Visual Studio Code"
   },
   "ZedIndustries.Zed": {
@@ -439,7 +439,7 @@
    "n": "Process Explorer"
   },
   "Microsoft.Sysinternals.RAMMap": {
-   "v": "1.63",
+   "v": "1.64",
    "n": "RAMMap"
   },
   "Microsoft.Sysinternals.Autoruns": {
@@ -487,7 +487,7 @@
    "n": "qBittorrent"
   },
   "Bitwarden.Bitwarden": {
-   "v": "2026.11.0",
+   "v": "2026.11.1",
    "n": "Bitwarden"
   },
   "KeePassXCTeam.KeePassXC": {
@@ -553,6 +553,21 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-12",
+   "p": [
+    [
+     "Blackphi6.PauseResumeAudioFade",
+     "Pause Resume Audio Fade",
+     "1.0.3"
+    ],
+    [
+     "prodbyEDDY.VCam",
+     "VCam",
+     "0.2.4"
+    ]
+   ]
+  },
   {
    "d": "2026-12-11",
    "p": [
@@ -3649,6 +3664,11 @@
    "2026-12-11",
    16883,
    208334
+  ],
+  [
+   "2026-12-12",
+   16885,
+   208671
   ]
  ]
 }
