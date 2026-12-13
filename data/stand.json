@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-13T14:54:15Z",
- "abgerufen": "2026-12-13T17:03:01Z",
- "pakete": 17062,
- "manifeste": 209066,
- "versionen": 73845,
- "kurznamen": 6460,
+ "stand": "2026-12-13T18:29:19Z",
+ "abgerufen": "2026-12-13T19:58:20Z",
+ "pakete": 17076,
+ "manifeste": 209129,
+ "versionen": 73853,
+ "kurznamen": 6472,
  "herausgeber": [
   [
    "Microsoft",
@@ -30,11 +30,11 @@
  "tags": [
   [
    "cli",
-   1087
+   1089
   ],
   [
    "ai",
-   866
+   868
   ],
   [
    "windows",
@@ -46,7 +46,7 @@
   ],
   [
    "llm",
-   490
+   491
   ],
   [
    "cross-platform",
@@ -66,11 +66,11 @@
   ],
   [
    "audio",
-   399
+   400
   ],
   [
    "video",
-   394
+   395
   ],
   [
    "agent",
@@ -106,7 +106,7 @@
   ],
   [
    "electron",
-   331
+   332
   ]
  ],
  "auswahl": {
@@ -592,6 +592,11 @@
      "2.7.0"
     ],
     [
+     "ai94iq.Copyloft",
+     "Copyloft",
+     "0.5.0"
+    ],
+    [
      "AiricLenz.Capcom",
      "capcom",
      "0.19.1"
@@ -692,6 +697,11 @@
      "1.4.0"
     ],
     [
+     "bnogalm.DeskFlower",
+     "DeskFlower",
+     "0.1.20"
+    ],
+    [
      "Borisovith.SerialB",
      "SerialB",
      "1.0.0"
@@ -747,6 +757,11 @@
      "1.1.1"
     ],
     [
+     "CrazyRabbit.Harbor",
+     "Harbor",
+     "0.9.244"
+    ],
+    [
      "Cross_Cleaner.Cross_Cleaner_GUI",
      "Cross Cleaner",
      "2.0.4.7.1"
@@ -770,6 +785,11 @@
      "dansaround.WhisperAround",
      "WhisperAround",
      "0.1.5"
+    ],
+    [
+     "Darkly.Darkly",
+     "Darkly",
+     "0.11.1"
     ],
     [
      "DarkRelay.PlaylistFlow",
@@ -892,6 +912,11 @@
      "1.0.3"
     ],
     [
+     "FusionSpace.HPR",
+     "FusionSpace HPR",
+     "0.1.0"
+    ],
+    [
      "GoblesWiki.NetWorks",
      "NetWorks",
      "1.6.2"
@@ -925,6 +950,11 @@
      "hazeliscoding.Prompuff",
      "Prompuff",
      "1.1.1"
+    ],
+    [
+     "hex-dump.PeriHub",
+     "PeriHub",
+     "0.13.0"
     ],
     [
      "HLPlanet.RTSOCDTester",
@@ -975,6 +1005,11 @@
      "ItsB.Jalebi",
      "Jalebi",
      "0.6.0"
+    ],
+    [
+     "JagaSec.NetworkLiveMonitor",
+     "Network Live Monitor",
+     "2.2.8"
     ],
     [
      "Jerryxf.TechNexus",
@@ -1092,14 +1127,29 @@
      "0.2.1"
     ],
     [
+     "NiRou.Rigside",
+     "Rigside",
+     "0.1.2"
+    ],
+    [
      "nohuto.RegKit",
      "RegKit",
      "1.0.2.0"
     ],
     [
+     "NotTimm.NebulaReader",
+     "Nebula Reader",
+     "0.1.11"
+    ],
+    [
      "Octelium.Octops",
      "octops",
      "0.44.0"
+    ],
+    [
+     "Oire.PlanCake",
+     "PlanCake",
+     "1.1.0.8"
     ],
     [
      "OleReinartz.stichos",
@@ -1115,6 +1165,11 @@
      "Omni.VerbNest",
      "VerbNest",
      "0.73.4"
+    ],
+    [
+     "Oniverse.Onicord",
+     "Onicord",
+     "0.4.3"
     ],
     [
      "OpenJS.Electron.45",
@@ -1215,6 +1270,11 @@
      "renderdrx-cmd.saintmeter",
      "saintMeter",
      "1.0.0"
+    ],
+    [
+     "RisAdams.Janus",
+     "Janus",
+     "0.9.0"
     ],
     [
      "rockbenben.ImgPrompt",
@@ -1417,6 +1477,11 @@
      "0.3.41"
     ],
     [
+     "WaveSpeedAI.WaveSpeed",
+     "WaveSpeed CLI",
+     "0.4.47"
+    ],
+    [
      "WordStarConverter.WordStarConverter",
      "WordStar Converter",
      "6.3.2"
@@ -1430,6 +1495,11 @@
      "YesLogic.Prince",
      "Prince",
      "17"
+    ],
+    [
+     "Zamlr.MusicZamlr",
+     "Music Zamlr",
+     "0.2.0"
     ],
     [
      "ZenForge.FlashTester",
@@ -4447,8 +4517,8 @@
   ],
   [
    "2026-12-13",
-   17062,
-   209066
+   17076,
+   209129
   ]
  ]
 }
