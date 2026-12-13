@@ -21,9 +21,6 @@ concurrency:
 jobs:
   bauen:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -52,5 +49,15 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+
+  # Eigener Job: Direkt nach dem Hochladen fand deploy-pages das Paket zweimal noch nicht
+  # (01.12. und 11.12.2026, „No artifacts named github-pages“). Zwischen zwei Jobs liegt genug Zeit.
+  ausliefern:
+    needs: bauen
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
