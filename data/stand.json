@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-13T18:29:19Z",
- "abgerufen": "2026-12-13T19:58:20Z",
- "pakete": 17076,
- "manifeste": 209129,
- "versionen": 73853,
- "kurznamen": 6472,
+ "stand": "2026-12-14T21:28:03Z",
+ "abgerufen": "2026-12-14T22:44:36Z",
+ "pakete": 17294,
+ "manifeste": 209827,
+ "versionen": 73993,
+ "kurznamen": 6634,
  "herausgeber": [
   [
    "Microsoft",
@@ -20,7 +20,7 @@
   ],
   [
    "Altova",
-   105
+   111
   ],
   [
    "KDE",
@@ -30,27 +30,27 @@
  "tags": [
   [
    "cli",
-   1089
+   1112
   ],
   [
    "ai",
-   868
+   885
   ],
   [
    "windows",
-   531
+   537
+  ],
+  [
+   "llm",
+   499
   ],
   [
    "web",
    497
   ],
   [
-   "llm",
-   491
-  ],
-  [
    "cross-platform",
-   478
+   479
   ],
   [
    "browser",
@@ -58,43 +58,47 @@
   ],
   [
    "rust",
-   419
+   426
   ],
   [
    "terminal",
-   401
+   412
   ],
   [
    "audio",
-   400
+   406
   ],
   [
    "video",
-   395
+   400
   ],
   [
    "agent",
+   372
+  ],
+  [
+   "editor",
    368
   ],
   [
    "programming",
-   365
+   366
   ],
   [
-   "editor",
-   364
+   "developer-tools",
+   365
   ],
   [
    "web-browser",
    358
   ],
   [
-   "developer-tools",
-   356
+   "large-language-model",
+   354
   ],
   [
-   "large-language-model",
-   352
+   "productivity",
+   343
   ],
   [
    "foss",
@@ -103,10 +107,6 @@
   [
    "java",
    333
-  ],
-  [
-   "electron",
-   332
   ]
  ],
  "auswahl": {
@@ -115,7 +115,7 @@
    "n": "Mozilla Firefox (en-US)"
   },
   "Google.Chrome": {
-   "v": "157.0.8103.79",
+   "v": "159.0.8154.59",
    "n": "Google Chrome"
   },
   "Brave.Brave": {
@@ -151,7 +151,7 @@
    "n": "Visual Studio Community 2022"
   },
   "JetBrains.Toolbox": {
-   "v": "3.10.0.0",
+   "v": "3.10.1.0",
    "n": "JetBrains Toolbox"
   },
   "Notepad++.Notepad++": {
@@ -219,7 +219,7 @@
    "n": "Rustup: the Rust toolchain installer"
   },
   "GoLang.Go": {
-   "v": "1.27.4",
+   "v": "1.27.5",
    "n": "Go Programming Language"
   },
   "EclipseAdoptium.Temurin.21.JDK": {
@@ -347,7 +347,7 @@
    "n": "OBS Studio"
   },
   "yt-dlp.yt-dlp": {
-   "v": "2026.12.06",
+   "v": "2026.12.12",
    "n": "yt-dlp"
   },
   "GIMP.GIMP": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.40.4",
+   "v": "12.41.0",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -546,13 +546,1108 @@
  "fehlt": [],
  "grenzen": {
   "treiber": 93,
-  "schriften": 24,
+  "schriften": 25,
   "firefoxSprachen": 310,
   "anzeigetreiber": [],
   "signal": true,
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-14",
+   "p": [
+    [
+     "1duo.snaptop",
+     "snaptop",
+     "0.1.0"
+    ],
+    [
+     "1nstntKaRma.LegacyPaintDarkMode",
+     "Legacy Paint Dark Mode",
+     "1.4"
+    ],
+    [
+     "AainaWorld.AainaDesktop",
+     "Aaina Desktop",
+     "0.1.4"
+    ],
+    [
+     "Aalsanie.Distroplane",
+     "Distroplane",
+     "1.0.0"
+    ],
+    [
+     "AbramIndustries.VibeTyper",
+     "Vibe Typer",
+     "1.6.6"
+    ],
+    [
+     "AbuSayed.Filmie",
+     "Filmie",
+     "0.2.1"
+    ],
+    [
+     "ActivityWatch.ActivityWatch.Tauri",
+     "ActivityWatch (Tauri)",
+     "0.14.1"
+    ],
+    [
+     "Aegisulf.LycanZip",
+     "LycanZip",
+     "1.3.1"
+    ],
+    [
+     "Aetox.AetoxHarness",
+     "Aetox Harness",
+     "1.10.18"
+    ],
+    [
+     "AimersLab.ChargeDeck",
+     "Charge Deck",
+     "0.1.0"
+    ],
+    [
+     "AIONS.TriEdit",
+     "TriEdit",
+     "1.3.27"
+    ],
+    [
+     "AIVentureStudios.PathfinderStudio",
+     "Pathfinder Studio",
+     "3.0.2"
+    ],
+    [
+     "akaneni.Yata",
+     "Yata",
+     "0.2.0"
+    ],
+    [
+     "Alice39s.xmtr",
+     "xmtr",
+     "0.2.6"
+    ],
+    [
+     "ALNajafi.iXpat",
+     "iXpat",
+     "0.2.14"
+    ],
+    [
+     "Alsharif.CaseKit",
+     "case-kit",
+     "1.0.0"
+    ],
+    [
+     "Altova.FlowForceServer.2027",
+     "Altova FlowForce Server",
+     "2027.00.00.01"
+    ],
+    [
+     "Altova.FlowForceServer.2027.Advanced",
+     "Altova FlowForce Server Advanced Edition",
+     "2027.00.00.01"
+    ],
+    [
+     "Altova.MapForceServer.2027",
+     "Altova MapForce Server",
+     "2027.00.00.01"
+    ],
+    [
+     "Altova.MissionKit.2027.Professional",
+     "Altova MissionKit 2027 Professional Edition",
+     "2027.00.00"
+    ],
+    [
+     "Altova.StyleVision.2027.Enterprise",
+     "Altova StyleVision 2027 Enterprise Edition",
+     "2027.00.00"
+    ],
+    [
+     "Altova.StyleVisionServer.2027",
+     "Altova StyleVision Server",
+     "2027.00.00.01"
+    ],
+    [
+     "amidexe.Govorun",
+     "Говорун",
+     "2.1.105"
+    ],
+    [
+     "AndreaAzzarello.Baton",
+     "Baton",
+     "1.5.0"
+    ],
+    [
+     "andrey-usa.compara",
+     "compara",
+     "0.5.3"
+    ],
+    [
+     "AnEvilBurrito.wpm",
+     "Windows Power Monitor",
+     "0.1.4"
+    ],
+    [
+     "Aofusa.Veil",
+     "veil",
+     "0.9.2"
+    ],
+    [
+     "APITestCenter.APITestCenter",
+     "APITestCenter",
+     "0.13.1"
+    ],
+    [
+     "Ariazonaa.paping",
+     "paping",
+     "0.1.0"
+    ],
+    [
+     "Ariazonaa.Sonarune",
+     "Sonarune",
+     "0.8.0"
+    ],
+    [
+     "ArixPHP.CLI",
+     "Arix CLI",
+     "0.4.6"
+    ],
+    [
+     "AtharvGogia.Circularity",
+     "Circularity",
+     "0.7.0"
+    ],
+    [
+     "awoaCrim.AnonHub",
+     "AnonHub",
+     "0.1.37"
+    ],
+    [
+     "Ayrton09.win-capture-audio",
+     "win-capture-audio",
+     "2.3.4"
+    ],
+    [
+     "Bacondude117.IMSU",
+     "IMSU",
+     "0.9.1"
+    ],
+    [
+     "Basswaves.Kinema",
+     "Skrin",
+     "0.25.0"
+    ],
+    [
+     "BeyondApp.DariChat",
+     "DariChat",
+     "3.7.0"
+    ],
+    [
+     "BitPlatform.BlazorUI",
+     "BlazorUI",
+     "325.33.68"
+    ],
+    [
+     "BitPlatform.Sales",
+     "Sales",
+     "325.33.84"
+    ],
+    [
+     "BitPlatform.Todo",
+     "Todo",
+     "325.33.84"
+    ],
+    [
+     "BitStream.File-INNsider",
+     "File-INNsider",
+     "46.11.2"
+    ],
+    [
+     "bohdaq.rws",
+     "rws",
+     "18.35.1"
+    ],
+    [
+     "Brlinkin.ReleaseGuard",
+     "ReleaseGuard",
+     "0.1.0-alpha"
+    ],
+    [
+     "Brokoskokoli.Lumaflip",
+     "Lumaflip",
+     "1.2.2"
+    ],
+    [
+     "Cairnea.Hedgerow",
+     "Hedgerow",
+     "1.2.2"
+    ],
+    [
+     "ChaosTic.Lyapunov",
+     "Lyapunov",
+     "0.2.1"
+    ],
+    [
+     "CherryShell.CherryShell",
+     "CherryShell",
+     "0.2"
+    ],
+    [
+     "ChowdhuryRifat.SnipCLI",
+     "SnipCLI",
+     "1.0.0"
+    ],
+    [
+     "ChronoProject.ChronoProject",
+     "Chrono Project",
+     "0.2.7"
+    ],
+    [
+     "Cimos.etchy",
+     "etchy",
+     "0.1.2"
+    ],
+    [
+     "clipocr.ClipOCR",
+     "ClipOCR",
+     "0.4.3"
+    ],
+    [
+     "coldhighsun.FluxTick",
+     "FluxTick",
+     "0.6.0"
+    ],
+    [
+     "DataZoo.fairyfly",
+     "fairyfly",
+     "2026.10.25.2"
+    ],
+    [
+     "DavidSalvador.ShuttleSCP",
+     "ShuttleSCP",
+     "0.31.5"
+    ],
+    [
+     "DenishChairany.Rotiva",
+     "Rotiva",
+     "1.8.0"
+    ],
+    [
+     "DeskPrime.Remotely",
+     "DeskPrime Remotely",
+     "1.32.0"
+    ],
+    [
+     "Dibs.Chalkd",
+     "Chalkd",
+     "1.3.0"
+    ],
+    [
+     "Dirondin.Varstotas",
+     "Varstotas",
+     "0.3.0"
+    ],
+    [
+     "DLSLabs.Daylo",
+     "Daylo",
+     "1.5.0"
+    ],
+    [
+     "Dockering.Dockering",
+     "Dockering",
+     "0.4.0"
+    ],
+    [
+     "dpologdvinity.yonder",
+     "yonder",
+     "0.4.1"
+    ],
+    [
+     "Draftable.DraftableClean",
+     "Draftable Clean",
+     "26.12.1"
+    ],
+    [
+     "eLh0m3r0.DBMastermind",
+     "DB Mastermind",
+     "1.6.0"
+    ],
+    [
+     "Elixpo.Crumb",
+     "Crumb",
+     "1.2.0"
+    ],
+    [
+     "Erkinbek.BigText",
+     "BigText",
+     "0.25.0"
+    ],
+    [
+     "evilsoft.MyDeskViewer",
+     "MyDeskViewer",
+     "26.1121.1849.615"
+    ],
+    [
+     "f1resh.SSHTermaq",
+     "SSHTermaq",
+     "1.2.0"
+    ],
+    [
+     "fadeltd.pdfunlock",
+     "pdfunlock",
+     "1.2.0"
+    ],
+    [
+     "fergus.WANWidgetForUniFi",
+     "WAN Widget for UniFi",
+     "0.3.0"
+    ],
+    [
+     "Fettle.Fettle",
+     "Fettle",
+     "1.1.0"
+    ],
+    [
+     "FissionAI.OpenSpec",
+     "OpenSpec",
+     "2.2.0"
+    ],
+    [
+     "FLABER87.Krupno",
+     "Krupno",
+     "0.2.6"
+    ],
+    [
+     "FlamingoAI.OpenFrameConsole",
+     "OpenFrame Console",
+     "1.0.196"
+    ],
+    [
+     "flavio.kuberlr",
+     "kuberlr",
+     "0.8.0"
+    ],
+    [
+     "Flowlab.Noteline",
+     "Noteline",
+     "0.2.35"
+    ],
+    [
+     "Fontra.FontraPak",
+     "Fontra Pak",
+     "2026.10.2"
+    ],
+    [
+     "FrankRay78.NetPace",
+     "NetPace",
+     "0.28.0"
+    ],
+    [
+     "GersonPortal.NotchIsla",
+     "Notch Isla",
+     "0.4.0"
+    ],
+    [
+     "gilnett.wstrace",
+     "wstrace",
+     "0.2.2"
+    ],
+    [
+     "grate-devs.grate",
+     "grate",
+     "2.3.0"
+    ],
+    [
+     "Grisbix.JobHunter",
+     "JobHunter",
+     "3.93.0"
+    ],
+    [
+     "groovg.clipjournal",
+     "clipjournal",
+     "0.1.0"
+    ],
+    [
+     "GXSZone.ClipboardX",
+     "ClipboardX",
+     "0.8.6"
+    ],
+    [
+     "HaltMode.Halt",
+     "Halt",
+     "0.12.4"
+    ],
+    [
+     "Hassaankh10.MenuOCR",
+     "MenuOCR",
+     "1.2.0"
+    ],
+    [
+     "hazeliscoding.Staypaw",
+     "Staypaw",
+     "1.0.0"
+    ],
+    [
+     "HeraldoAntunes.GizLivre",
+     "Giz Livre",
+     "1.22.0"
+    ],
+    [
+     "HeraldoAntunes.GizNaTela",
+     "Giz na Tela",
+     "1.4.2"
+    ],
+    [
+     "HttpsAgent.HttpsAgent",
+     "HttpsAgent",
+     "0.2.2"
+    ],
+    [
+     "huvubb.SystemToolbox",
+     "System Toolbox",
+     "1.10.2"
+    ],
+    [
+     "Hyacinthe-primus.FileConverterPro",
+     "File Converter Pro",
+     "1.0.8"
+    ],
+    [
+     "indep-arg.Osprey",
+     "Osprey",
+     "0.10.1"
+    ],
+    [
+     "InfomaniakNetworkSA.kDrive",
+     "kDrive",
+     "4.0.4.2"
+    ],
+    [
+     "InnerVoiceCloud.inneRVoice",
+     "inneRVoice",
+     "1.1.5"
+    ],
+    [
+     "Intel.OpenVINO.ModelServer.2026.3.0",
+     "Intel® OpenVINO Model Server",
+     "2026.3.0.0"
+    ],
+    [
+     "Issinoho.veetee",
+     "veetee",
+     "1.13.1"
+    ],
+    [
+     "james-6-23.ModelProbe",
+     "ModelProbe",
+     "0.1.5"
+    ],
+    [
+     "janhavitripurwar.caffeinate",
+     "caffeinate",
+     "0.1.0"
+    ],
+    [
+     "JebbyCodes.OpenTick",
+     "OpenTick",
+     "0.4.0"
+    ],
+    [
+     "Jennefer.Hub",
+     "Jennefer Hub",
+     "1.0.0"
+    ],
+    [
+     "JorgeAlonso.PlexusTerm",
+     "PlexusTerm",
+     "0.2.21"
+    ],
+    [
+     "Josepavese.Nido",
+     "Nido",
+     "4.9.0"
+    ],
+    [
+     "JuanCortes.SupraPDFStudio",
+     "SupraPDF Studio",
+     "1.1.0"
+    ],
+    [
+     "Kadal.KadalDeck",
+     "Kadal Deck",
+     "0.2.1"
+    ],
+    [
+     "KBroneZ.TavernLedger",
+     "Tavern Ledger",
+     "0.2.7"
+    ],
+    [
+     "keepclip.keepclip",
+     "keepclip",
+     "0.1.0"
+    ],
+    [
+     "kewldan.Tether",
+     "Tether",
+     "0.1.0"
+    ],
+    [
+     "Kilobyte.Transition",
+     "Kilobyte Transition",
+     "1.5.1"
+    ],
+    [
+     "KilotonLabs.KeyCadence.Trial",
+     "KeyCadence Trial",
+     "2.4.0"
+    ],
+    [
+     "kimvais.vjuu",
+     "vjuu",
+     "0.3.3"
+    ],
+    [
+     "Konvir.Konvir",
+     "Konvir",
+     "0.14.0"
+    ],
+    [
+     "LaRevueGeeK.RustMusic",
+     "RustMusic",
+     "0.3.0"
+    ],
+    [
+     "LastSaveApp.LastSave",
+     "LastSave",
+     "0.6.1"
+    ],
+    [
+     "leandrop2103.rping",
+     "rping",
+     "0.1.0"
+    ],
+    [
+     "Leidian.LDBoost",
+     "雷电加速器",
+     "1.3.13"
+    ],
+    [
+     "lemonadesaltbagel.sill",
+     "sill",
+     "0.4.0"
+    ],
+    [
+     "lightnet.lightbench",
+     "lightBench",
+     "0.5.4-beta"
+    ],
+    [
+     "Lokashaka.Lokashaka",
+     "Lokashaka",
+     "1.0.0"
+    ],
+    [
+     "lucixdev.Geminus",
+     "Geminus",
+     "1.1.0"
+    ],
+    [
+     "marler8997.anyzig",
+     "anyzig",
+     "2026.10.23"
+    ],
+    [
+     "Matteo842.Wallfinch",
+     "Wallfinch",
+     "1.2.0"
+    ],
+    [
+     "mdi1984.Graft",
+     "Graft",
+     "1.1.1"
+    ],
+    [
+     "meSingh.PolinRiderScanner",
+     "polinrider-scanner",
+     "4.0.0"
+    ],
+    [
+     "Mezi.Mezi",
+     "Mezi",
+     "0.3.0"
+    ],
+    [
+     "misutesu-desu.SwiftExplorer",
+     "Swift Explorer",
+     "0.10.0"
+    ],
+    [
+     "MohammedElsayedAhmed.Sedjem",
+     "Sedjem",
+     "0.3.1"
+    ],
+    [
+     "Moralia.Leve",
+     "Leve",
+     "0.5.0"
+    ],
+    [
+     "morfredus.AntRenamerQt",
+     "Ant Renamer Qt",
+     "3.5.0"
+    ],
+    [
+     "narkotrxll.InputSplit",
+     "InputSplit",
+     "0.1.15"
+    ],
+    [
+     "NirLotan.GlideDeck",
+     "GlideDeck",
+     "0.1.6"
+    ],
+    [
+     "NNDDRebuild.NNDD-RE",
+     "NNDD-RE",
+     "1.1.0"
+    ],
+    [
+     "Numelon.Sklair",
+     "Sklair",
+     "0.4.0"
+    ],
+    [
+     "Nyan4eg.Futuretray",
+     "Futuretray",
+     "1.4.0"
+    ],
+    [
+     "Ontiqo.LeafViewer",
+     "Leaf Viewer",
+     "2.9.1.0"
+    ],
+    [
+     "OpenRDAP.rdap",
+     "OpenRDAP",
+     "0.10.2"
+    ],
+    [
+     "Oracle.MySQLConnectorODBC",
+     "MySQL Connector/ODBC",
+     "26.7.1"
+    ],
+    [
+     "Orthant.Orthant",
+     "Orthant",
+     "1.2.0"
+    ],
+    [
+     "OvermindLabs.PraxisChat",
+     "Praxis Chat",
+     "0.1.0"
+    ],
+    [
+     "Oxyde.Oxyde",
+     "Oxyde",
+     "2.3.2"
+    ],
+    [
+     "packetThrower.etch341",
+     "etch341",
+     "0.8.1"
+    ],
+    [
+     "Parallax373.Messy",
+     "Messy",
+     "1.1.1"
+    ],
+    [
+     "Paulodemoc.DragConvert",
+     "DragConvert",
+     "0.1.1"
+    ],
+    [
+     "PerritoDeck.PerritoDeck",
+     "PerritoDeck",
+     "0.1.0"
+    ],
+    [
+     "PhilippSchmalen.MDeer",
+     "MDeer",
+     "0.5.1"
+    ],
+    [
+     "PlanetLinux98.Weatherspell",
+     "Weatherspell",
+     "0.2.0"
+    ],
+    [
+     "Pleno.Pleno",
+     "Pleno",
+     "0.4.0"
+    ],
+    [
+     "poola-vii.TwoTile",
+     "TwoTile",
+     "1.0.9"
+    ],
+    [
+     "PortDock.ModbusMaster",
+     "PortDock Modbus Master",
+     "0.12.0"
+    ],
+    [
+     "PortDock.ModbusSlave",
+     "PortDock Modbus Slave",
+     "0.12.0"
+    ],
+    [
+     "PortDock.NetScan",
+     "PortDock Net Scan",
+     "0.12.0"
+    ],
+    [
+     "PortDock.Plot",
+     "PortDock Plot",
+     "0.12.0"
+    ],
+    [
+     "PortDock.PortInspector",
+     "PortDock Port Inspector",
+     "0.12.0"
+    ],
+    [
+     "PortDock.SCPI",
+     "PortDock SCPI",
+     "0.12.0"
+    ],
+    [
+     "PortDock.Serial",
+     "PortDock Serial",
+     "0.12.0"
+    ],
+    [
+     "PortDock.TCP",
+     "PortDock TCP",
+     "0.12.0"
+    ],
+    [
+     "PrecisionCrab.Daynizer",
+     "Daynizer",
+     "0.9.4"
+    ],
+    [
+     "QuantumMaterials.HanFlowCap",
+     "HanFlow Cap",
+     "0.46.5"
+    ],
+    [
+     "QuantumMaterials.HanFlowFinder",
+     "HanFlow Finder",
+     "0.9.6"
+    ],
+    [
+     "QuantumMaterials.HanFlowZip",
+     "HanFlow Zip",
+     "0.11.12"
+    ],
+    [
+     "ractive.satx",
+     "satx",
+     "0.10.2"
+    ],
+    [
+     "ralphk-86.PlayMode",
+     "PlayMode",
+     "0.2.0"
+    ],
+    [
+     "Rayforge.Rayforge",
+     "Rayforge",
+     "1.13.0"
+    ],
+    [
+     "rearzty.MorphTo",
+     "MorphTo",
+     "0.4.3"
+    ],
+    [
+     "Reelary.Reelary",
+     "Reelary",
+     "1.5.1"
+    ],
+    [
+     "rhun.rhun",
+     "rhun",
+     "0.19.0"
+    ],
+    [
+     "RobertasTa.Skaitykle",
+     "Skaitykle",
+     "0.2.0"
+    ],
+    [
+     "rockbenben.RcloneDeck",
+     "rclone-deck",
+     "0.1.0"
+    ],
+    [
+     "rockbenben.SubtitleTranslator",
+     "Subtitle Translator",
+     "3.2.1"
+    ],
+    [
+     "RSJSoftware.Groundskeeper",
+     "Groundskeeper",
+     "0.197.0"
+    ],
+    [
+     "sailry.SailryCode",
+     "Sailry Code",
+     "0.4.15"
+    ],
+    [
+     "ScanPrint.ScanPrint",
+     "ScanPrint",
+     "0.1.5"
+    ],
+    [
+     "ScarletKc.Hatoba",
+     "Hatoba",
+     "0.8.7"
+    ],
+    [
+     "scottlz0310.clp2cfg",
+     "clp2cfg",
+     "0.4.1"
+    ],
+    [
+     "sevagjb.PrintView3D",
+     "PrintView3D",
+     "0.14.3"
+    ],
+    [
+     "ShipitSoftware.CsvValidator",
+     "Shipit CSV Validator",
+     "0.1.0"
+    ],
+    [
+     "ShortArrow.ssh-copy-id",
+     "ssh-copy-id",
+     "0.1.3"
+    ],
+    [
+     "sinnerk.envdoctor",
+     "envdoctor",
+     "0.1.1"
+    ],
+    [
+     "Softlid.Softlid",
+     "Softlid",
+     "1.1.0"
+    ],
+    [
+     "SoftOrbits.AIPhotoCulling",
+     "AI Photo Culling",
+     "1.0"
+    ],
+    [
+     "SoftOrbits.CorruptedSSDRecoveryTool",
+     "Corrupted SSD Recovery Tool",
+     "4.5"
+    ],
+    [
+     "SoftOrbits.MBOXToPDFConverter",
+     "MBOX to PDF Converter",
+     "1.4"
+    ],
+    [
+     "SoftOrbits.MSGToEMLConverter",
+     "MSG to EML Converter",
+     "1.3"
+    ],
+    [
+     "SoftOrbits.PDFPasswordRecovery",
+     "PDF Password Recovery",
+     "1.2"
+    ],
+    [
+     "SoftOrbits.PSTRepairTool",
+     "PST Repair Tool",
+     "1.6"
+    ],
+    [
+     "SolaceSoftware.Cursors",
+     "Solace Cursors",
+     "1.0.2"
+    ],
+    [
+     "Solavixa.WebArchive",
+     "Solavixa Web Archive",
+     "2.1"
+    ],
+    [
+     "SrIruma.repoctx",
+     "repoctx",
+     "0.10.0"
+    ],
+    [
+     "SubhransuDe.ControlFreak",
+     "ControlFreak",
+     "0.1.0"
+    ],
+    [
+     "SurcoApp.Surco",
+     "Surco",
+     "1.52.0"
+    ],
+    [
+     "swisstopo.GeoSuite",
+     "GeoSuite",
+     "1.7.5542"
+    ],
+    [
+     "T3Tools.tsc-rs",
+     "tsc-rs",
+     "0.8.0"
+    ],
+    [
+     "TeamAugury.Augry",
+     "Augry",
+     "0.6.5"
+    ],
+    [
+     "therealMKD.yt-msd",
+     "yt-msd",
+     "4.1"
+    ],
+    [
+     "TideReach.HybridADManager",
+     "Hybrid AD Manager",
+     "1.2.1"
+    ],
+    [
+     "timemir.PagleCompanion",
+     "Pagle Companion",
+     "0.1.0"
+    ],
+    [
+     "Tinix.Tinix",
+     "TINIX",
+     "1.0.0"
+    ],
+    [
+     "TranMinhKhoi.SATF",
+     "SATF",
+     "1.2.0"
+    ],
+    [
+     "Trimble.TrimbleSyncManager",
+     "Trimble Sync Manager",
+     "3.10.4"
+    ],
+    [
+     "ttrackii.ttrackii",
+     "ttrackii",
+     "0.1.0"
+    ],
+    [
+     "Unboom.Unboom",
+     "Unboom",
+     "0.2.0"
+    ],
+    [
+     "Upsun.CLI",
+     "Upsun CLI",
+     "5.19.1"
+    ],
+    [
+     "Valleysoft.Dredge",
+     "Dredge",
+     "7.0.0"
+    ],
+    [
+     "VidyasagarAcademy.9-zip",
+     "9-zip",
+     "1.0.0"
+    ],
+    [
+     "WachirawitKaewdaeng.BatteryTray",
+     "Battery Tray",
+     "1.1.0"
+    ],
+    [
+     "WiggleGrid.WiggleGrid",
+     "WiggleGrid",
+     "0.1.7"
+    ],
+    [
+     "WingetEasy.WingetEasy",
+     "WingetEasy",
+     "1.0.0"
+    ],
+    [
+     "Xcomart.Rudbgen",
+     "rudbgen",
+     "0.2.4"
+    ],
+    [
+     "Xevrion.HatchZip",
+     "HatchZip",
+     "0.1.14"
+    ],
+    [
+     "XiangFu.FloatingPomodoro",
+     "Floating Pomodoro",
+     "1.0.2"
+    ],
+    [
+     "xiaojunyang0805.Yang-MarkD",
+     "Yang-MarkD",
+     "1.0.4"
+    ],
+    [
+     "YoannDev90.assetgen",
+     "assetgen",
+     "0.1.0"
+    ],
+    [
+     "YoannDev90.iconkit",
+     "iconkit",
+     "0.1.0"
+    ],
+    [
+     "YoannDev90.startperf",
+     "startperf",
+     "0.1.0"
+    ],
+    [
+     "YouCoded.YouCoded",
+     "YouCoded",
+     "1.3.5"
+    ],
+    [
+     "YueMiyuki.Risuko",
+     "Risuko",
+     "2.0.5"
+    ],
+    [
+     "YueMiyuki.Risuko.CLI",
+     "Risuko CLI",
+     "2.0.5"
+    ],
+    [
+     "Zacess.Profile",
+     "Zacess Profile",
+     "1.0.1"
+    ],
+    [
+     "zanza00.WhatToRun",
+     "What to Run",
+     "0.9.0"
+    ]
+   ]
+  },
   {
    "d": "2026-12-13",
    "p": [
@@ -4242,121 +5337,6 @@
      "1.0.2"
     ]
    ]
-  },
-  {
-   "d": "2026-11-14",
-   "p": [
-    [
-     "Batronix.Prog-Express",
-     "Prog-Express",
-     "3.9.5.0"
-    ],
-    [
-     "DozenPartsOfTheKing.Glo",
-     "Glo",
-     "1.0.0"
-    ],
-    [
-     "earubioc.MDK",
-     "MDK",
-     "2.9.1"
-    ],
-    [
-     "HarjjotSinghh.Helicon",
-     "Helicon",
-     "0.21.1"
-    ],
-    [
-     "HOL.Guard",
-     "HOL Guard",
-     "3.0.92"
-    ],
-    [
-     "IBM.Semeru.27.JRE",
-     "IBM Semeru Runtime Open Edition (JRE) 27",
-     "27.0.1.0"
-    ],
-    [
-     "ISpotify.ISpotify",
-     "iSpotify",
-     "18.0.0"
-    ],
-    [
-     "jmrplens.libgen-mcp",
-     "libgen-mcp",
-     "1.7.2"
-    ],
-    [
-     "Latias94.MermanCLI",
-     "Merman CLI",
-     "0.10.0"
-    ],
-    [
-     "Microsoft.Gaming.XBOXDeveloperCLI",
-     "XBOX Developer CLI",
-     "0.2.1"
-    ],
-    [
-     "MrErrorSan.ThinkVisionControl",
-     "ThinkVision Control",
-     "0.0.7"
-    ],
-    [
-     "NanmiCoder.ClaudeCodeHaha",
-     "Claude Code Haha",
-     "0.7.8"
-    ],
-    [
-     "NitinYadav.CampusConnect",
-     "CURAJ Campus Connect",
-     "1.1.0"
-    ],
-    [
-     "ParoStatus.ParoStatusXML",
-     "ParoStatus.de XML",
-     "85.5"
-    ],
-    [
-     "PROJECTTEAMFORYOU.WindowLayout",
-     "WindowLayout",
-     "1.3.0"
-    ],
-    [
-     "RenderCoder.PlaneCLI",
-     "plane-cli",
-     "0.1.3"
-    ],
-    [
-     "SnifferLP.Mnemo",
-     "Mnemo",
-     "1.2.5"
-    ],
-    [
-     "stixez.SyncCrate",
-     "SyncCrate",
-     "0.8.8"
-    ],
-    [
-     "TechSmith.Snagit.2027",
-     "Snagit 2027",
-     "27.0.0"
-    ],
-    [
-     "Unseenkey.Unseenkey",
-     "Unseenkey",
-     "0.1.9"
-    ],
-    [
-     "vdnp.ProjeYoneticisi",
-     "Proje Yöneticisi",
-     "1.2.0"
-    ],
-    [
-     "Verdictan.Verdictan",
-     "Verdictan",
-     "0.6.30"
-    ]
-   ]
   }
  ],
  "verlauf": [
@@ -4519,6 +5499,11 @@
    "2026-12-13",
    17076,
    209129
+  ],
+  [
+   "2026-12-14",
+   17294,
+   209827
   ]
  ]
 }
