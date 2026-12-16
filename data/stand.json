@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-16T00:07:57Z",
- "abgerufen": "2026-12-16T01:15:19Z",
- "pakete": 17409,
- "manifeste": 210459,
- "versionen": 74129,
- "kurznamen": 6708,
+ "stand": "2026-12-16T15:24:29Z",
+ "abgerufen": "2026-12-16T16:00:20Z",
+ "pakete": 17416,
+ "manifeste": 210840,
+ "versionen": 74232,
+ "kurznamen": 6713,
  "herausgeber": [
   [
    "Microsoft",
@@ -30,7 +30,7 @@
  "tags": [
   [
    "cli",
-   1124
+   1125
   ],
   [
    "ai",
@@ -38,7 +38,7 @@
   ],
   [
    "windows",
-   539
+   540
   ],
   [
    "llm",
@@ -46,15 +46,15 @@
   ],
   [
    "web",
-   497
+   496
   ],
   [
    "cross-platform",
-   479
+   480
   ],
   [
    "browser",
-   451
+   450
   ],
   [
    "rust",
@@ -66,7 +66,7 @@
   ],
   [
    "audio",
-   409
+   410
   ],
   [
    "video",
@@ -90,7 +90,7 @@
   ],
   [
    "web-browser",
-   358
+   357
   ],
   [
    "large-language-model",
@@ -98,7 +98,7 @@
   ],
   [
    "productivity",
-   353
+   354
   ],
   [
    "foss",
@@ -131,7 +131,7 @@
    "n": "Zen Browser"
   },
   "LibreWolf.LibreWolf": {
-   "v": "162.0-1",
+   "v": "162.0.1-1",
    "n": "LibreWolf"
   },
   "Microsoft.Edge": {
@@ -287,7 +287,7 @@
    "n": "Everything"
   },
   "AntibodySoftware.WizTree": {
-   "v": "4.34",
+   "v": "4.35",
    "n": "WizTree"
   },
   "WinDirStat.WinDirStat": {
@@ -415,7 +415,7 @@
    "n": "CPUID HWMonitor"
   },
   "CPUID.CPU-Z": {
-   "v": "3.02",
+   "v": "3.02.1",
    "n": "CPUID CPU-Z"
   },
   "TechPowerUp.GPU-Z": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.41.1",
+   "v": "12.41.2",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -567,6 +567,11 @@
      "0.1"
     ],
     [
+     "AbhishekChandra.Blindspot",
+     "Blindspot",
+     "0.1.3"
+    ],
+    [
      "AbolDev.Kumo",
      "Kumo",
      "1.13.0"
@@ -642,6 +647,11 @@
      "0.8.0"
     ],
     [
+     "Base14.Scout",
+     "Scout CLI",
+     "0.23.0"
+    ],
+    [
      "BioKalandra.Oreja",
      "Oreja",
      "0.1.0"
@@ -715,6 +725,11 @@
      "dspv.CaprockDesktop",
      "Caprock",
      "0.232.1"
+    ],
+    [
+     "eddyuk.NumPaDeck",
+     "NumPaDeck",
+     "1.0.0"
     ],
     [
      "EFF.apkeep",
@@ -852,6 +867,16 @@
      "2.3.4"
     ],
     [
+     "Lendarixon.LindaProbe",
+     "Linda Probe",
+     "2.0.0"
+    ],
+    [
+     "LinceIngenieria.LinceCAD",
+     "LinceCAD",
+     "1.3.0"
+    ],
+    [
      "Lincos.LiteTune",
      "LiteTune",
      "1.2.1.0"
@@ -982,6 +1007,11 @@
      "1.1.11"
     ],
     [
+     "RDCDesign.AudioTester2",
+     "AudioTester2",
+     "2.2.75.1349"
+    ],
+    [
      "rgdevment.CoPanda",
      "CoPanda",
      "3.14.2"
@@ -1000,6 +1030,11 @@
      "RusFere.rus-pdf",
      "RUS PDF Editor",
      "0.8.76"
+    ],
+    [
+     "scarletjess77.Kova",
+     "Kova",
+     "0.1.31"
     ],
     [
      "ScorpioSoftware.WinSysLive",
@@ -1070,6 +1105,11 @@
      "SoftOrbits.QFXToPDFConverter",
      "QFX to PDF Converter",
      "1.0"
+    ],
+    [
+     "SoftOrbits.SketchDrawer",
+     "Sketch Drawer",
+     "13.1"
     ],
     [
      "SpiralScout.RoadRunner",
@@ -6067,8 +6107,8 @@
   ],
   [
    "2026-12-16",
-   17409,
-   210459
+   17416,
+   210840
   ]
  ]
 }
