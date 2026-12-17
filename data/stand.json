@@ -1,14 +1,14 @@
 {
- "stand": "2026-12-16T15:24:29Z",
- "abgerufen": "2026-12-16T16:00:20Z",
- "pakete": 17416,
- "manifeste": 210840,
- "versionen": 74232,
- "kurznamen": 6713,
+ "stand": "2026-12-17T10:11:10Z",
+ "abgerufen": "2026-12-17T11:42:49Z",
+ "pakete": 17429,
+ "manifeste": 211557,
+ "versionen": 74399,
+ "kurznamen": 6727,
  "herausgeber": [
   [
    "Microsoft",
-   464
+   463
   ],
   [
    "Mozilla",
@@ -30,19 +30,19 @@
  "tags": [
   [
    "cli",
-   1125
+   1128
   ],
   [
    "ai",
-   892
+   894
   ],
   [
    "windows",
-   540
+   541
   ],
   [
    "llm",
-   503
+   504
   ],
   [
    "web",
@@ -54,15 +54,15 @@
   ],
   [
    "browser",
-   450
+   451
   ],
   [
    "rust",
-   428
+   430
   ],
   [
    "terminal",
-   415
+   418
   ],
   [
    "audio",
@@ -74,23 +74,23 @@
   ],
   [
    "agent",
-   374
+   373
   ],
   [
    "editor",
-   371
+   373
+  ],
+  [
+   "developer-tools",
+   370
   ],
   [
    "programming",
    368
   ],
   [
-   "developer-tools",
-   366
-  ],
-  [
    "web-browser",
-   357
+   358
   ],
   [
    "large-language-model",
@@ -98,7 +98,7 @@
   ],
   [
    "productivity",
-   354
+   355
   ],
   [
    "foss",
@@ -111,11 +111,11 @@
  ],
  "auswahl": {
   "Mozilla.Firefox": {
-   "v": "162.0",
+   "v": "162.0.1",
    "n": "Mozilla Firefox (en-US)"
   },
   "Google.Chrome": {
-   "v": "159.0.8154.59",
+   "v": "159.0.8154.108",
    "n": "Google Chrome"
   },
   "Brave.Brave": {
@@ -123,7 +123,7 @@
    "n": "Brave"
   },
   "Vivaldi.Vivaldi": {
-   "v": "8.3.4191.57",
+   "v": "8.3.4191.59",
    "n": "Vivaldi"
   },
   "Zen-Team.Zen-Browser": {
@@ -139,11 +139,11 @@
    "n": "Microsoft Edge"
   },
   "Microsoft.VisualStudioCode": {
-   "v": "1.149.1",
+   "v": "1.151.0",
    "n": "Microsoft Visual Studio Code"
   },
   "ZedIndustries.Zed": {
-   "v": "1.32.0",
+   "v": "1.33.0",
    "n": "Zed"
   },
   "Microsoft.VisualStudio.2022.Community": {
@@ -171,7 +171,7 @@
    "n": "Godot Engine"
   },
   "GodotEngine.GodotEngine.Mono": {
-   "v": "4.7.2",
+   "v": "4.8",
    "n": "Godot Engine (Mono)"
   },
   "Microsoft.WindowsTerminal": {
@@ -251,7 +251,7 @@
    "n": "Docker Desktop"
   },
   "Oracle.VirtualBox": {
-   "v": "7.2.22",
+   "v": "7.2.24",
    "n": "Oracle VirtualBox"
   },
   "Git.Git": {
@@ -259,11 +259,11 @@
    "n": "Git"
   },
   "GitHub.cli": {
-   "v": "2.106.1",
+   "v": "2.108.0",
    "n": "GitHub CLI"
   },
   "GitHub.GitHubDesktop": {
-   "v": "4.0.0",
+   "v": "4.0.1",
    "n": "GitHub Desktop"
   },
   "TortoiseGit.TortoiseGit": {
@@ -387,7 +387,7 @@
    "n": "GOG GALAXY"
   },
   "ElectronicArts.EADesktop": {
-   "v": "13.841.1.6356",
+   "v": "13.847.2.6362",
    "n": "EA app"
   },
   "Ubisoft.Connect": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.41.2",
+   "v": "12.41.3",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -539,7 +539,7 @@
    "n": "Claude"
   },
   "Anthropic.ClaudeCode": {
-   "v": "2.1.345",
+   "v": "2.1.351",
    "n": "Claude Code"
   }
  },
@@ -553,6 +553,106 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-17",
+   "p": [
+    [
+     "AhaSend.CLI",
+     "AhaSend CLI",
+     "0.3.0"
+    ],
+    [
+     "AiricLenz.Apogee",
+     "apogee",
+     "0.39.0"
+    ],
+    [
+     "BaldBeardedBuilder.WalkThisWayforCommandPalette",
+     "Walk This Way for Command Palette",
+     "1.0.0.0"
+    ],
+    [
+     "Bolove.BoMirror",
+     "BoMirror",
+     "1.4.3"
+    ],
+    [
+     "CommerceKit.CLI",
+     "CommerceKit CLI",
+     "0.1.0-preview.3"
+    ],
+    [
+     "Dynooh.MiniPixels",
+     "Dynooh MiniPixels",
+     "1.2.0"
+    ],
+    [
+     "Dynooh.SiteManager",
+     "Dynooh SiteManager",
+     "0.1.8"
+    ],
+    [
+     "erkemoz.PDFToolkit",
+     "Erkemoz - PDF Toolkit",
+     "1.0.0"
+    ],
+    [
+     "faratech.fwdslash",
+     "fwdslash",
+     "0.1.5"
+    ],
+    [
+     "hwhang0917.LocalEml",
+     "Local Eml",
+     "0.17.0"
+    ],
+    [
+     "knst0.Reveal",
+     "Reveal",
+     "0.6.0"
+    ],
+    [
+     "MOAS.Rotator",
+     "MOAS Rotator",
+     "2.0.1"
+    ],
+    [
+     "Orivon.Browser.Preview",
+     "Orivon Browser Preview",
+     "0.0.8"
+    ],
+    [
+     "RadareOrg.Radare2",
+     "radare2",
+     "6.2.6"
+    ],
+    [
+     "RonaldGoodchild.DriveMapperPro",
+     "DriveMapper Pro",
+     "6.0.0"
+    ],
+    [
+     "RoosteSSH.RoosteSSH",
+     "Rooste SSH",
+     "0.5.1"
+    ],
+    [
+     "SodaPopSystems.frms",
+     "frms",
+     "0.1.6"
+    ],
+    [
+     "Solessfir.lazyp4",
+     "lazyp4",
+     "1.0.1"
+    ],
+    [
+     "StevenPickles.SpaceBadger",
+     "SpaceBadger",
+     "0.3.0"
+    ]
+   ]
+  },
   {
    "d": "2026-12-16",
    "p": [
@@ -5772,171 +5872,6 @@
      "1.1.2"
     ]
    ]
-  },
-  {
-   "d": "2026-11-17",
-   "p": [
-    [
-     "1broseidon.ketch",
-     "ketch",
-     "0.20.1"
-    ],
-    [
-     "AnshPatel.RecallOS",
-     "RecallOS",
-     "2.5.0"
-    ],
-    [
-     "AnyStorage.AnyStorage",
-     "AnyStorage",
-     "0.2.24"
-    ],
-    [
-     "dagaza.Qube.CUDA",
-     "Qube (CUDA)",
-     "1.3.53"
-    ],
-    [
-     "daisy-the-rabbit.SubExtractor",
-     "SubExtractor",
-     "2.0.1"
-    ],
-    [
-     "DewDB.DewDB",
-     "DewDB",
-     "1.1.0"
-    ],
-    [
-     "DominicLutz.BenchMeisterPCCheck",
-     "BenchMeister PC-Check",
-     "1.0.15"
-    ],
-    [
-     "EmoFa.tsuzuki",
-     "tsuzuki",
-     "0.4.0"
-    ],
-    [
-     "GaijinEntertainment.daslang",
-     "daslang",
-     "0.6.4"
-    ],
-    [
-     "GitRevenge.GitRevenge",
-     "Git Revenge",
-     "1.0.0"
-    ],
-    [
-     "Java-Mx.BitChat",
-     "BitChat RustPy",
-     "0.3.1"
-    ],
-    [
-     "karefined-eng.EleViewer",
-     "EleViewer",
-     "1.3.7"
-    ],
-    [
-     "Keskiyo.KesVio",
-     "KesVio",
-     "0.5.3"
-    ],
-    [
-     "KingDasWinx.Dexo",
-     "Dexo",
-     "1.2.0"
-    ],
-    [
-     "Macronaut.Macronaut",
-     "Macronaut",
-     "2.3.6"
-    ],
-    [
-     "MarcusBoni.ISPer",
-     "ISPer",
-     "0.20.0"
-    ],
-    [
-     "Martoto.PerfectWin11",
-     "Perfect Win11",
-     "0.1.0"
-    ],
-    [
-     "MattHartley.netwatch",
-     "netwatch",
-     "0.32.1"
-    ],
-    [
-     "NotHarshhaa.DevOpsToolsInstaller",
-     "DevOps Tools Installer",
-     "3.1.3"
-    ],
-    [
-     "NuclearMeltdown.qBlank",
-     "qBlank",
-     "7.2.2"
-    ],
-    [
-     "OlimoffDev.StereoKeeper",
-     "StereoKeeper",
-     "3.0.0.0"
-    ],
-    [
-     "OmniDICOM.OmniDICOM",
-     "OmniDICOM",
-     "1.1.6"
-    ],
-    [
-     "PlummersSoftwareLLC.TMOG",
-     "Task Manager TMOG",
-     "1.0.0.0"
-    ],
-    [
-     "RatomirJovanovic.PandaWard",
-     "PandaWard",
-     "0.2.17"
-    ],
-    [
-     "RigSmith.CodexRig",
-     "CodexRig",
-     "1.19.0"
-    ],
-    [
-     "SosomLab.NexaCoffee",
-     "Nexa Coffee",
-     "0.1.1"
-    ],
-    [
-     "soulvon.AnyBridge",
-     "AnyBridge",
-     "1.1.12"
-    ],
-    [
-     "Sumetio.Sumetio",
-     "Sumetio",
-     "1.8.0"
-    ],
-    [
-     "Tamakichi23.GeminiUsageMonitor",
-     "Gemini Usage Monitor",
-     "0.1.12"
-    ],
-    [
-     "WhoIsMars.LinerFM",
-     "LinerFM",
-     "1.7.0"
-    ],
-    [
-     "xronocode.Mark",
-     "Mark",
-     "2.8.2"
-    ],
-    [
-     "Zubyr.Devpit",
-     "Devpit",
-     "0.1.0"
-    ]
-   ]
   }
  ],
  "verlauf": [
@@ -6109,6 +6044,11 @@
    "2026-12-16",
    17416,
    210840
+  ],
+  [
+   "2026-12-17",
+   17429,
+   211557
   ]
  ]
 }
