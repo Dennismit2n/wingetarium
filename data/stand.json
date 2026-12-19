@@ -1,14 +1,14 @@
 {
- "stand": "2026-12-18T08:45:51Z",
- "abgerufen": "2026-12-18T11:22:49Z",
- "pakete": 17457,
- "manifeste": 212208,
- "versionen": 74586,
- "kurznamen": 6749,
+ "stand": "2026-12-19T08:44:55Z",
+ "abgerufen": "2026-12-19T10:48:40Z",
+ "pakete": 17470,
+ "manifeste": 212866,
+ "versionen": 74774,
+ "kurznamen": 6763,
  "herausgeber": [
   [
    "Microsoft",
-   463
+   462
   ],
   [
    "Mozilla",
@@ -30,15 +30,15 @@
  "tags": [
   [
    "cli",
-   1132
+   1134
   ],
   [
    "ai",
-   894
+   895
   ],
   [
    "windows",
-   542
+   543
   ],
   [
    "llm",
@@ -46,31 +46,31 @@
   ],
   [
    "web",
-   496
+   495
   ],
   [
    "cross-platform",
-   480
+   481
   ],
   [
    "browser",
-   451
+   452
   ],
   [
    "rust",
-   430
+   432
   ],
   [
    "terminal",
-   419
+   420
   ],
   [
    "audio",
-   411
+   412
   ],
   [
    "video",
-   402
+   405
   ],
   [
    "agent",
@@ -90,7 +90,7 @@
   ],
   [
    "web-browser",
-   358
+   359
   ],
   [
    "large-language-model",
@@ -105,8 +105,8 @@
    340
   ],
   [
-   "java",
-   334
+   "electron",
+   335
   ]
  ],
  "auswahl": {
@@ -119,7 +119,7 @@
    "n": "Google Chrome"
   },
   "Brave.Brave": {
-   "v": "159.1.101.66",
+   "v": "159.1.101.67",
    "n": "Brave"
   },
   "Vivaldi.Vivaldi": {
@@ -127,7 +127,7 @@
    "n": "Vivaldi"
   },
   "Zen-Team.Zen-Browser": {
-   "v": "1.25.1b",
+   "v": "1.27b",
    "n": "Zen Browser"
   },
   "LibreWolf.LibreWolf": {
@@ -139,7 +139,7 @@
    "n": "Microsoft Edge"
   },
   "Microsoft.VisualStudioCode": {
-   "v": "1.151.0",
+   "v": "1.151.1",
    "n": "Microsoft Visual Studio Code"
   },
   "ZedIndustries.Zed": {
@@ -175,7 +175,7 @@
    "n": "Godot Engine (Mono)"
   },
   "Microsoft.WindowsTerminal": {
-   "v": "1.25.3131.0",
+   "v": "1.25.3521.0",
    "n": "Windows Terminal"
   },
   "Microsoft.PowerShell": {
@@ -275,7 +275,7 @@
    "n": "7-Zip"
   },
   "M2Team.NanaZip": {
-   "v": "7.0.1882.0",
+   "v": "7.0.1935.0",
    "n": "NanaZip"
   },
   "RARLab.WinRAR": {
@@ -395,7 +395,7 @@
    "n": "Ubisoft Connect"
   },
   "Discord.Discord": {
-   "v": "1.0.9274",
+   "v": "1.0.9275",
    "n": "Discord"
   },
   "Nvidia.GeForceNow": {
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.41.3",
+   "v": "12.41.7",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -535,7 +535,7 @@
    "n": "Zoom Workplace"
   },
   "Anthropic.Claude": {
-   "v": "19.9903.1",
+   "v": "19.28495.1",
    "n": "Claude"
   },
   "Anthropic.ClaudeCode": {
@@ -553,6 +553,96 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-19",
+   "p": [
+    [
+     "14ag.dlna_server_14ag",
+     "dlna-server",
+     "2.26.7640"
+    ],
+    [
+     "AlienHub.NetCheck",
+     "NetCheck",
+     "3.0.0"
+    ],
+    [
+     "basmulder03.repo-keeper",
+     "repo-keeper",
+     "0.1.0-beta.7"
+    ],
+    [
+     "HARMONICinsight.InsightDocTranslator",
+     "Insight Doc Translator",
+     "1.0.9"
+    ],
+    [
+     "HARMONICinsight.InsightTrainingStudio",
+     "Insight Training Studio",
+     "1.1.3"
+    ],
+    [
+     "LastBrowser.LastBrowser",
+     "LastBrowser",
+     "0.1.60"
+    ],
+    [
+     "LaurentVolff.Cuty-SSH",
+     "Cuty-SSH",
+     "0.11.5"
+    ],
+    [
+     "LengxiQwQ.PlaylistOut",
+     "PlaylistOut",
+     "3.1.0"
+    ],
+    [
+     "lkurcak.gud",
+     "gud",
+     "0.1.9"
+    ],
+    [
+     "MAMONOV.Kadrik",
+     "Kadrik",
+     "1.1.0"
+    ],
+    [
+     "MouseOS.MouseOS",
+     "MouseOS",
+     "2.28.1"
+    ],
+    [
+     "PitKrew.PitKrew",
+     "PitKrew",
+     "0.1.0"
+    ],
+    [
+     "Quantum-suite-org.QuantumVault",
+     "Quantum Vault",
+     "0.1.2"
+    ],
+    [
+     "W3IR.Browser",
+     "W3IR Browser",
+     "1.7.0"
+    ],
+    [
+     "WaseemAnjum.Plinth",
+     "Plinth",
+     "1.0.0"
+    ],
+    [
+     "Wheatlay.Buffer",
+     "Buffer",
+     "0.4.7"
+    ],
+    [
+     "Zuentec.ORDNA",
+     "ORDNA",
+     "0.53.2"
+    ]
+   ]
+  },
   {
    "d": "2026-12-18",
    "p": [
@@ -5967,46 +6057,6 @@
      "4.14.2"
     ]
    ]
-  },
-  {
-   "d": "2026-11-19",
-   "p": [
-    [
-     "Avarwand.ABFZ",
-     "ABFZ",
-     "1.4"
-    ],
-    [
-     "Avarwand.APC",
-     "APC",
-     "2.5"
-    ],
-    [
-     "Awake.AwakeSimpleS1",
-     "Awake Simple Series 1",
-     "1.0"
-    ],
-    [
-     "CrawlCove.CrawlCove",
-     "Crawl Cove",
-     "1.1.0"
-    ],
-    [
-     "Ontiqo.Guestbay",
-     "Guestbay",
-     "1.8.1.0"
-    ],
-    [
-     "RodolphoBrock.labctl",
-     "labctl (unofficial Windows build)",
-     "0.1.112-win.2"
-    ],
-    [
-     "SmartDraw.SmartDraw",
-     "SmartDraw",
-     "24.4.17"
-    ]
-   ]
   }
  ],
  "verlauf": [
@@ -6189,6 +6239,11 @@
    "2026-12-18",
    17457,
    212208
+  ],
+  [
+   "2026-12-19",
+   17470,
+   212866
   ]
  ]
 }
