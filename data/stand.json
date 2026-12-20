@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-19T08:44:55Z",
- "abgerufen": "2026-12-19T10:48:40Z",
+ "stand": "2026-12-20T01:45:59Z",
+ "abgerufen": "2026-12-20T10:52:26Z",
  "pakete": 17470,
- "manifeste": 212866,
- "versionen": 74774,
+ "manifeste": 213193,
+ "versionen": 74859,
  "kurznamen": 6763,
  "herausgeber": [
   [
@@ -127,7 +127,7 @@
    "n": "Vivaldi"
   },
   "Zen-Team.Zen-Browser": {
-   "v": "1.27b",
+   "v": "1.27.1b",
    "n": "Zen Browser"
   },
   "LibreWolf.LibreWolf": {
@@ -187,7 +187,7 @@
    "n": "Oh My Posh"
   },
   "Starship.Starship": {
-   "v": "1.28.0",
+   "v": "1.28.1",
    "n": "starship"
   },
   "Microsoft.PowerToys": {
@@ -5967,96 +5967,6 @@
      "2026.4.15"
     ]
    ]
-  },
-  {
-   "d": "2026-11-20",
-   "p": [
-    [
-     "AccessibleTools.ResourceAnalyzer",
-     "Resource Analyzer for Windows",
-     "2.0.0"
-    ],
-    [
-     "ActivityWatch.ActivityWatch.Beta",
-     "ActivityWatch",
-     "0.14.0b8"
-    ],
-    [
-     "ActivityWatch.ActivityWatch.Beta.Tauri",
-     "ActivityWatch",
-     "0.14.0b8"
-    ],
-    [
-     "BardurNielsen.FileMinify",
-     "FileMinify",
-     "1.0.1"
-    ],
-    [
-     "DeveloperEva.Conchshell",
-     "Conchshell",
-     "2.17.0"
-    ],
-    [
-     "ElementalGenius.TidyFlow",
-     "TidyFlow",
-     "2.0.0"
-    ],
-    [
-     "Grishachev.Thermiqra",
-     "Thermiqra",
-     "1.0.0"
-    ],
-    [
-     "JacobHuemmer.m365",
-     "m365",
-     "0.1.1"
-    ],
-    [
-     "LookoutNVR.Desktop",
-     "LookoutNVR Desktop",
-     "2026.10.17"
-    ],
-    [
-     "LookoutNVR.Server",
-     "LookoutNVR Server",
-     "2026.10.17"
-    ],
-    [
-     "Naliwe.Knitty",
-     "Knitty",
-     "0.7.0"
-    ],
-    [
-     "Neyino.CLI",
-     "Neyino CLI",
-     "0.6.0"
-    ],
-    [
-     "Neyino.Desktop",
-     "Neyino Desktop",
-     "0.6.0"
-    ],
-    [
-     "Scalebrowser.Scalebrowser",
-     "Scalebrowser",
-     "0.16.0"
-    ],
-    [
-     "SoftOrbits.BatchPictureResizer",
-     "Batch Picture Resizer",
-     "14.2"
-    ],
-    [
-     "VladyslavFedoniuk.UpWatchr",
-     "UpWatchr",
-     "2026.9.3"
-    ],
-    [
-     "zhitong.SoloMD",
-     "SoloMD",
-     "4.14.2"
-    ]
-   ]
   }
  ],
  "verlauf": [
@@ -6244,6 +6154,11 @@
    "2026-12-19",
    17470,
    212866
+  ],
+  [
+   "2026-12-20",
+   17470,
+   213193
   ]
  ]
 }
