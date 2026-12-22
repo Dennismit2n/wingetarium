@@ -1,14 +1,14 @@
 {
- "stand": "2026-12-20T01:45:59Z",
- "abgerufen": "2026-12-21T13:02:45Z",
- "pakete": 17470,
- "manifeste": 213193,
- "versionen": 74859,
- "kurznamen": 6763,
+ "stand": "2026-12-22T10:56:08Z",
+ "abgerufen": "2026-12-22T12:44:03Z",
+ "pakete": 17512,
+ "manifeste": 214583,
+ "versionen": 75186,
+ "kurznamen": 6794,
  "herausgeber": [
   [
    "Microsoft",
-   462
+   463
   ],
   [
    "Mozilla",
@@ -30,11 +30,11 @@
  "tags": [
   [
    "cli",
-   1134
+   1143
   ],
   [
    "ai",
-   895
+   899
   ],
   [
    "windows",
@@ -42,7 +42,7 @@
   ],
   [
    "llm",
-   504
+   505
   ],
   [
    "web",
@@ -58,11 +58,11 @@
   ],
   [
    "rust",
-   432
+   433
   ],
   [
    "terminal",
-   420
+   424
   ],
   [
    "audio",
@@ -73,16 +73,16 @@
    405
   ],
   [
+   "developer-tools",
+   374
+  ],
+  [
    "agent",
    373
   ],
   [
    "editor",
    373
-  ],
-  [
-   "developer-tools",
-   370
   ],
   [
    "programming",
@@ -93,12 +93,12 @@
    359
   ],
   [
-   "large-language-model",
-   356
+   "productivity",
+   358
   ],
   [
-   "productivity",
-   355
+   "large-language-model",
+   356
   ],
   [
    "foss",
@@ -111,7 +111,7 @@
  ],
  "auswahl": {
   "Mozilla.Firefox": {
-   "v": "162.0.1",
+   "v": "162.0.2",
    "n": "Mozilla Firefox (en-US)"
   },
   "Google.Chrome": {
@@ -123,7 +123,7 @@
    "n": "Brave"
   },
   "Vivaldi.Vivaldi": {
-   "v": "8.3.4191.59",
+   "v": "8.3.4191.64",
    "n": "Vivaldi"
   },
   "Zen-Team.Zen-Browser": {
@@ -339,7 +339,7 @@
    "n": "FFmpeg"
   },
   "HandBrake.HandBrake": {
-   "v": "1.11.2",
+   "v": "1.12.0",
    "n": "HandBrake"
   },
   "OBSProject.OBSStudio": {
@@ -380,7 +380,7 @@
   },
   "EpicGames.EpicGamesLauncher": {
    "v": "1.3.210.0",
-   "n": "Epic Games Launcher"
+   "n": "Epic Games Launcher (Legacy)"
   },
   "GOG.Galaxy": {
    "v": "2.1.10.56",
@@ -475,7 +475,7 @@
    "n": "MobaXterm"
   },
   "Postman.Postman": {
-   "v": "12.41.7",
+   "v": "12.42.1",
    "n": "Postman"
   },
   "Insomnia.Insomnia": {
@@ -511,7 +511,7 @@
    "n": "Obsidian"
   },
   "Joplin.Joplin": {
-   "v": "3.7.24",
+   "v": "3.7.27",
    "n": "Joplin"
   },
   "Notion.Notion": {
@@ -531,21 +531,21 @@
    "n": "Telegram Desktop"
   },
   "Zoom.Zoom": {
-   "v": "7.2.51704",
+   "v": "7.3.55563",
    "n": "Zoom Workplace"
   },
   "Anthropic.Claude": {
-   "v": "19.28495.1",
+   "v": "19.39161.4",
    "n": "Claude"
   },
   "Anthropic.ClaudeCode": {
-   "v": "2.1.351",
+   "v": "2.1.352",
    "n": "Claude Code"
   }
  },
  "fehlt": [],
  "grenzen": {
-  "treiber": 93,
+  "treiber": 94,
   "schriften": 25,
   "firefoxSprachen": 310,
   "anzeigetreiber": [],
@@ -553,6 +553,236 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-22",
+   "p": [
+    [
+     "abdoufermat5.Herbarium",
+     "Herbarium",
+     "0.2.0"
+    ],
+    [
+     "axchisan.LostAndPrompt",
+     "Lost & Prompt",
+     "0.2.0"
+    ],
+    [
+     "AxialSolutions.KyriosForge.Companion",
+     "KyriosForge Desktop Companion",
+     "0.1.65"
+    ],
+    [
+     "bernaljeanp.USBoot",
+     "USBoot",
+     "0.2.2"
+    ],
+    [
+     "ByteHawk.Kalima",
+     "Kalima",
+     "0.9.76"
+    ],
+    [
+     "ejfkdev.apix",
+     "apix",
+     "0.0.2"
+    ],
+    [
+     "ejfkdev.dns",
+     "dns",
+     "0.3.0"
+    ],
+    [
+     "ejfkdev.oss",
+     "oss",
+     "0.2.5"
+    ],
+    [
+     "ejfkdev.udf",
+     "udf",
+     "0.7.8"
+    ],
+    [
+     "ejfkdev.zaip",
+     "ZAIP",
+     "1.1.0"
+    ],
+    [
+     "fxd-gif.VibeDesk",
+     "VibeDesk",
+     "2.1.1"
+    ],
+    [
+     "gabrielolvv.Ghostclip",
+     "Ghostclip",
+     "0.8.2"
+    ],
+    [
+     "harder.SkillView",
+     "SkillView",
+     "1.0.1"
+    ],
+    [
+     "Harshul1484.oow",
+     "out-of-windows",
+     "0.2.0"
+    ],
+    [
+     "huvubb.FastDL",
+     "fastdl",
+     "1.1"
+    ],
+    [
+     "huvubb.FastDLAndroidFiles",
+     "FastDL Android APK files",
+     "1.0.0"
+    ],
+    [
+     "huvubb.WimManager",
+     "WimManager",
+     "2.0.0"
+    ],
+    [
+     "KIR.Szafir",
+     "Szafir",
+     "2.0.0.711"
+    ],
+    [
+     "KloBraticc.Voidstrap",
+     "Voidstrap",
+     "1.1.3.7"
+    ],
+    [
+     "MEXAGORA.VRAMZero",
+     "VRAM Zero",
+     "2.0.1"
+    ],
+    [
+     "mfleshner.CarbonFreeze",
+     "CarbonFreeze",
+     "0.2.1"
+    ],
+    [
+     "Microsoft.SystemCenter.MomADAdmin",
+     "MOM AD Configuration Tool",
+     "2025"
+    ],
+    [
+     "Multifactor.Multifactor",
+     "Multifactor",
+     "1.4.1"
+    ],
+    [
+     "Namtudifreefire.OjGen",
+     "OJGen",
+     "3.1.0"
+    ],
+    [
+     "NguyenTruong354.LiveServe",
+     "live-serve",
+     "0.4.3"
+    ],
+    [
+     "Octelium.Octelium",
+     "octelium",
+     "0.44.0"
+    ],
+    [
+     "Octelium.OcteliumDesktop",
+     "Octelium Desktop",
+     "0.2.5"
+    ],
+    [
+     "OpenCLICollective.google-readwrite",
+     "Google Read-Write CLI",
+     "2.0.17"
+    ],
+    [
+     "Qualcomm.HexagonNPUDriver",
+     "Qualcomm Hexagon NPU Driver",
+     "1.0.0.14"
+    ],
+    [
+     "Qualcomm.MDC",
+     "Qualcomm Memory Dump Collector",
+     "1.2.2"
+    ],
+    [
+     "Qualcomm.SecurityTools",
+     "Qualcomm Security Tools",
+     "1.50"
+    ],
+    [
+     "Qualcomm.Snapdragon.ESRT",
+     "Snapdragon Enterprise Software Readiness Tool",
+     "1.0.4"
+    ],
+    [
+     "QuantumMaterials.HanFlowCut",
+     "HanFlow Cut",
+     "0.11.6"
+    ],
+    [
+     "QuantumMaterials.HanFlowImage",
+     "HanFlow Image",
+     "0.11.9"
+    ],
+    [
+     "QuantumMaterials.HanFlowPlayer",
+     "HanFlow Player",
+     "0.6.6"
+    ],
+    [
+     "SealedPrint.Relay",
+     "Sealed Print Relay",
+     "1.0.0-rc.76"
+    ],
+    [
+     "smbCloud.CLI",
+     "smbCloud CLI",
+     "0.7.5"
+    ],
+    [
+     "SoftOrbits.EMLToPDFConverter",
+     "EML to PDF Converter",
+     "1.7"
+    ],
+    [
+     "SoftOrbits.MSGToPDFConverter",
+     "MSG to PDF Converter",
+     "1.3"
+    ],
+    [
+     "Spruill-1.DiskClone",
+     "diskclone",
+     "1.0.0"
+    ],
+    [
+     "Taheri-meisam.Shoji",
+     "Shoji",
+     "1.23.1"
+    ],
+    [
+     "the-code-fixer-23.agent_resource",
+     "Agent Resource",
+     "0.1.0"
+    ],
+    [
+     "WindInput.WindInput",
+     "清风输入法",
+     "0.136.0"
+    ],
+    [
+     "YoannDev90.logstream",
+     "logstream",
+     "0.1.0"
+    ],
+    [
+     "Yuchen95.LucidDesk",
+     "LucidDesk",
+     "0.30.1"
+    ]
+   ]
+  },
   {
    "d": "2026-12-19",
    "p": [
@@ -5787,51 +6017,6 @@
      "0.1.3"
     ]
    ]
-  },
-  {
-   "d": "2026-11-22",
-   "p": [
-    [
-     "AnujSharma.AIVoiceStudio",
-     "AI Voice Studio",
-     "2026.3.7"
-    ],
-    [
-     "HetaProject.HetaCompiler",
-     "heta-compiler",
-     "0.12.1"
-    ],
-    [
-     "hMailServer.hMailServer",
-     "hMailServer",
-     "5.7.2.3164"
-    ],
-    [
-     "HX.LumenbyHX",
-     "Lumen by HX",
-     "1.5.0"
-    ],
-    [
-     "KristianNagel.AstroDimmer",
-     "Astro Dimmer",
-     "1.5.0.0"
-    ],
-    [
-     "lhak.DependenciesWAS",
-     "DependenciesWAS",
-     "20241214"
-    ],
-    [
-     "Microsoft.MicrosoftODBCDriver17forSQLServe",
-     "MicrosoftODBCDriver17forSQLServe",
-     "17.10.5.1"
-    ],
-    [
-     "RobertasTa.SpeakDream",
-     "SpeakDream",
-     "1.0.0"
-    ]
-   ]
   }
  ],
  "verlauf": [
@@ -6029,6 +6214,11 @@
    "2026-12-21",
    17470,
    213193
+  ],
+  [
+   "2026-12-22",
+   17512,
+   214583
   ]
  ]
 }
