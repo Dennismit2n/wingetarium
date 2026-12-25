@@ -1,14 +1,14 @@
 {
- "stand": "2026-12-24T10:34:47Z",
- "abgerufen": "2026-12-24T12:31:34Z",
- "pakete": 17604,
- "manifeste": 215852,
- "versionen": 75533,
- "kurznamen": 6866,
+ "stand": "2026-12-25T10:33:30Z",
+ "abgerufen": "2026-12-25T12:17:07Z",
+ "pakete": 17672,
+ "manifeste": 216418,
+ "versionen": 75672,
+ "kurznamen": 6911,
  "herausgeber": [
   [
    "Microsoft",
-   465
+   466
   ],
   [
    "Mozilla",
@@ -30,11 +30,11 @@
  "tags": [
   [
    "cli",
-   1156
+   1158
   ],
   [
    "ai",
-   907
+   917
   ],
   [
    "windows",
@@ -42,7 +42,7 @@
   ],
   [
    "llm",
-   508
+   512
   ],
   [
    "web",
@@ -50,7 +50,7 @@
   ],
   [
    "cross-platform",
-   482
+   483
   ],
   [
    "browser",
@@ -58,39 +58,39 @@
   ],
   [
    "rust",
-   438
+   440
   ],
   [
    "terminal",
-   432
+   434
   ],
   [
    "audio",
-   415
+   416
   ],
   [
    "video",
-   408
+   410
   ],
   [
    "developer-tools",
-   380
+   382
   ],
   [
    "editor",
-   374
+   376
   ],
   [
    "agent",
-   373
+   375
+  ],
+  [
+   "productivity",
+   370
   ],
   [
    "programming",
    368
-  ],
-  [
-   "productivity",
-   366
   ],
   [
    "web-browser",
@@ -127,7 +127,7 @@
    "n": "Vivaldi"
   },
   "Zen-Team.Zen-Browser": {
-   "v": "1.27.1b",
+   "v": "1.28b",
    "n": "Zen Browser"
   },
   "LibreWolf.LibreWolf": {
@@ -151,7 +151,7 @@
    "n": "Visual Studio Community 2022"
   },
   "JetBrains.Toolbox": {
-   "v": "3.10.1.0",
+   "v": "3.10.2.0",
    "n": "JetBrains Toolbox"
   },
   "Notepad++.Notepad++": {
@@ -423,11 +423,11 @@
    "n": "TechPowerUp GPU-Z"
   },
   "CrystalDewWorld.CrystalDiskInfo": {
-   "v": "9.9.5",
+   "v": "9.9.6",
    "n": "CrystalDiskInfo"
   },
   "CrystalDewWorld.CrystalDiskMark": {
-   "v": "9.0.3",
+   "v": "9.0.4",
    "n": "CrystalDiskMark"
   },
   "Microsoft.Sysinternals.Suite": {
@@ -483,7 +483,7 @@
    "n": "Insomnia"
   },
   "qBittorrent.qBittorrent": {
-   "v": "5.3.1",
+   "v": "5.3.2",
    "n": "qBittorrent"
   },
   "Bitwarden.Bitwarden": {
@@ -553,6 +553,351 @@
   "musicbee": false
  },
  "neu": [
+  {
+   "d": "2026-12-25",
+   "p": [
+    [
+     "Adlistic.HyperVoice",
+     "HyperVoice",
+     "0.6.29"
+    ],
+    [
+     "aiVOLUTION.dotXPANDER",
+     ".XPANDER",
+     "0.5.15"
+    ],
+    [
+     "AryaSharma.Bunbun",
+     "Bunbun",
+     "0.3.5"
+    ],
+    [
+     "AstraLabs.Quo",
+     "Quo",
+     "1.8.4"
+    ],
+    [
+     "Avarwand.AVE",
+     "AVE",
+     "1.6.15.1"
+    ],
+    [
+     "Avarwand.AWT",
+     "AWT",
+     "1.5.3.29"
+    ],
+    [
+     "Bare7a.BarSQL",
+     "BarSQL",
+     "1.2.8"
+    ],
+    [
+     "Blame.Blame",
+     "Blame",
+     "1.3.5"
+    ],
+    [
+     "Caniko.Sorrel",
+     "Sorrel",
+     "0.4.0"
+    ],
+    [
+     "CarlosDarko.Claudagotchi",
+     "Claudagotchi",
+     "0.5.10"
+    ],
+    [
+     "Clovis500c.Legato",
+     "Legato",
+     "1.1.681"
+    ],
+    [
+     "Coolbreeze88.Electrik",
+     "Electrik",
+     "0.1.0"
+    ],
+    [
+     "cyz-yt.OrkaNote",
+     "OrkaNote",
+     "3.2.1"
+    ],
+    [
+     "Darek3399.MCPHotplug",
+     "MCP Hotplug",
+     "0.9.89"
+    ],
+    [
+     "DaveEuson.Netpals",
+     "Netpals",
+     "0.3.2"
+    ],
+    [
+     "DaveEuson.RigMatch",
+     "RigMatch",
+     "0.11.2"
+    ],
+    [
+     "DonislawDev.BetterWindowsServices",
+     "Better Windows Services",
+     "0.5.0"
+    ],
+    [
+     "DonislawDev.BetterWindowsServices.CLI",
+     "Better Windows Services CLI",
+     "0.5.0"
+    ],
+    [
+     "DonislawDev.NaughtyKeyboard",
+     "Naughty Keyboard",
+     "0.3.0"
+    ],
+    [
+     "DonislawDev.NaughtyKeyboard.CLI",
+     "Naughty Keyboard CLI",
+     "0.3.0"
+    ],
+    [
+     "dream-rec.DreamPaper",
+     "DreamPaper",
+     "0.2.1"
+    ],
+    [
+     "Enesoglu.USBRelay",
+     "USB Relay",
+     "0.3.0-alpha.1"
+    ],
+    [
+     "EscanorLabs.Escanor",
+     "Escanor",
+     "0.10.31"
+    ],
+    [
+     "EvgLans.ScreenChick",
+     "ScreenChick",
+     "1.1.0"
+    ],
+    [
+     "FrameScale.FrameScaleAI",
+     "FrameScale AI",
+     "0.1.3"
+    ],
+    [
+     "haliskilic.ser2netweb",
+     "ser2netweb",
+     "3.1.0"
+    ],
+    [
+     "hclivess.summoner",
+     "summoner",
+     "1.2"
+    ],
+    [
+     "Hofknecht.SystemTrayMenu",
+     "SystemTrayMenu",
+     "3.1.155"
+    ],
+    [
+     "INotSleep.Detour",
+     "Detour",
+     "0.5.0"
+    ],
+    [
+     "Jeray665.Tidy",
+     "Tidy",
+     "1.3.2"
+    ],
+    [
+     "KovaPDF.KovaPDF",
+     "KovaPDF",
+     "1.3.0"
+    ],
+    [
+     "krezio.Framecalm",
+     "Framecalm",
+     "0.5.2"
+    ],
+    [
+     "LahaiRoi.MDNote",
+     "MDNote",
+     "2.9.1"
+    ],
+    [
+     "LegalHiTech.LHTReader",
+     "LHT Reader",
+     "1.0.7"
+    ],
+    [
+     "m1nuzz.FluxLauncher",
+     "Flux Launcher",
+     "0.1.146"
+    ],
+    [
+     "mercy123xz.Pulse",
+     "Pulse",
+     "1.2.4"
+    ],
+    [
+     "MichalSarna.BaseCreator",
+     "BaseCreator",
+     "3.7.4"
+    ],
+    [
+     "Microsoft.Surface.DiagnosticToolkitForBusiness",
+     "Microsoft Surface Diagnostic Toolkit for Business",
+     "2.239.139"
+    ],
+    [
+     "Nebur692.MeshCentralClient",
+     "MeshCentral Windows Client",
+     "0.14.0"
+    ],
+    [
+     "Nireus79.Socrates",
+     "Socrates",
+     "0.1.0-beta.5"
+    ],
+    [
+     "nuncaeslupus.NachoViewer",
+     "Nacho Viewer",
+     "0.1.0"
+    ],
+    [
+     "OkuFlow.OkuRead",
+     "OkuRead",
+     "0.2.38"
+    ],
+    [
+     "ozkancirak.Ration",
+     "Ration",
+     "0.9.1"
+    ],
+    [
+     "Qualcomm.Launcher",
+     "Qualcomm Launcher",
+     "2.2"
+    ],
+    [
+     "rauell1.DriveSweep",
+     "DriveSweep",
+     "0.7.6"
+    ],
+    [
+     "Rheosoft.Lorenz",
+     "Lorenz",
+     "0.1.0"
+    ],
+    [
+     "Sarmad.InstaWords",
+     "InstaWords",
+     "1.1.0"
+    ],
+    [
+     "Savoreux.Winsta",
+     "Winsta",
+     "0.1.0"
+    ],
+    [
+     "SoftOrbits.AIPhotoEditor",
+     "AI Photo Editor",
+     "11.1"
+    ],
+    [
+     "SoftOrbits.CSVToPDFConverter",
+     "CSV to PDF Converter",
+     "1.0"
+    ],
+    [
+     "SoftOrbits.CSVToVCFConverter",
+     "CSV to VCF Converter",
+     "1.0"
+    ],
+    [
+     "SoftOrbits.DigitalPhotoSuite",
+     "SoftOrbits Digital Photo Suite",
+     "16.0"
+    ],
+    [
+     "SoftOrbits.FlashDriveRecovery",
+     "Flash Drive Recovery",
+     "4.8"
+    ],
+    [
+     "SoftOrbits.MBOXViewerTool",
+     "MBOX Viewer Tool",
+     "3.2"
+    ],
+    [
+     "SoftOrbits.NSFToPSTConverterTool",
+     "NSF to PST Converter Tool",
+     "1.5"
+    ],
+    [
+     "SoftOrbits.OutlookDuplicateRemover",
+     "Outlook Duplicate Remover",
+     "1.4"
+    ],
+    [
+     "SoftOrbits.PasswordRemoverToolForPowerPoint",
+     "Password Remover Tool for PowerPoint",
+     "1.2"
+    ],
+    [
+     "SoftOrbits.PCOptimizerSoftware",
+     "PC Optimizer Software - Speed Up",
+     "1.2"
+    ],
+    [
+     "SoftOrbits.PictureDoctor",
+     "Picture Doctor",
+     "4.0"
+    ],
+    [
+     "SoftOrbits.PSTToPDFConverter",
+     "PST to PDF Converter",
+     "1.3"
+    ],
+    [
+     "SoftOrbits.QIFToQBOConverter",
+     "QIF to QBO Converter",
+     "1.1"
+    ],
+    [
+     "SoftOrbits.USBDriveEncryption",
+     "USB Drive Encryption",
+     "3.3"
+    ],
+    [
+     "sphrd.SpacePie",
+     "SpacePie",
+     "2.0.1"
+    ],
+    [
+     "Swiftwave.SwiftwaveTweaks",
+     "Swiftwave Tweaks",
+     "3.1.0"
+    ],
+    [
+     "Syedtaj7.Deskvert",
+     "Deskvert",
+     "1.17.0"
+    ],
+    [
+     "Theonefolio.Ravkit",
+     "Ravkit Desktop",
+     "1.2.0"
+    ],
+    [
+     "WindthornDevelopment.WageTracker",
+     "WageTracker",
+     "1.0.0"
+    ],
+    [
+     "YashwanthKamireddi.Skykeep",
+     "Skykeep",
+     "0.1.4"
+    ]
+   ]
+  },
   {
    "d": "2026-12-24",
    "p": [
@@ -6187,141 +6532,6 @@
      "0.1.1"
     ]
    ]
-  },
-  {
-   "d": "2026-11-25",
-   "p": [
-    [
-     "Amluto.Steps",
-     "Steps by Amluto",
-     "1.0.2"
-    ],
-    [
-     "Aqua.Sharply",
-     "Sharply",
-     "1.4.1"
-    ],
-    [
-     "arnab825.MissionControl",
-     "Mission Control",
-     "3.8.1"
-    ],
-    [
-     "AutoIDM.pdt",
-     "pdt",
-     "0.1.13"
-    ],
-    [
-     "echoHello.Pidex",
-     "pidex",
-     "2026.9.28.2"
-    ],
-    [
-     "FaizanAshiq.Tinysnap",
-     "Tinysnap",
-     "1.5.5"
-    ],
-    [
-     "HollerBell.HollerBell",
-     "Holler Bell",
-     "1.7.0"
-    ],
-    [
-     "KalkmanCode.Beamer",
-     "Beamer",
-     "1.5.13"
-    ],
-    [
-     "khanhtd36.lazygit-khanhtd36",
-     "lazygit-khanhtd36",
-     "0.65.1"
-    ],
-    [
-     "kimmansur.Gaugely",
-     "Gaugely",
-     "0.8.0"
-    ],
-    [
-     "LeandroFerreira.3DNewEraAI",
-     "3D New Era AI",
-     "3.1.0"
-    ],
-    [
-     "lemueldls.typbase",
-     "Typbase",
-     "0.5.3"
-    ],
-    [
-     "Liasoft.covdbg",
-     "covdbg",
-     "1.4.0"
-    ],
-    [
-     "markdown-office.mdoffice",
-     "mdoffice",
-     "0.2.2"
-    ],
-    [
-     "maxnevans.CommandPaletteLLM",
-     "Command Palette LLM",
-     "0.1.0"
-    ],
-    [
-     "PED.CpuThermometar",
-     "CPU thermometer",
-     "0.1.0"
-    ],
-    [
-     "RareWares.OggEnc2",
-     "OggEnc2",
-     "2.88"
-    ],
-    [
-     "smarciva.smarcivaZIP",
-     "smarcivaZIP",
-     "1.0.0"
-    ],
-    [
-     "SolimarkLLC.ScribeHold",
-     "ScribeHold",
-     "1.1.41.7138"
-    ],
-    [
-     "StrictLLM.StrictLLM",
-     "StrictLLM Chat",
-     "2.2.8"
-    ],
-    [
-     "Thebanri.LimoniVoice",
-     "Limoni Voice",
-     "1.17.10"
-    ],
-    [
-     "ThinkWatchProject.ThinkWatchLite",
-     "ThinkWatch Lite",
-     "2026.10.34"
-    ],
-    [
-     "TipTeknologiiPraksisAS.TapMap",
-     "TapMap",
-     "1.14.7"
-    ],
-    [
-     "Trustfall.Parterre",
-     "parterre",
-     "0.5.1"
-    ],
-    [
-     "tstone-1.tpdf",
-     "tpdf",
-     "26.11.14"
-    ],
-    [
-     "XBOX.cli",
-     "XBOX CLI",
-     "0.5.1"
-    ]
-   ]
   }
  ],
  "verlauf": [
@@ -6534,6 +6744,11 @@
    "2026-12-24",
    17604,
    215852
+  ],
+  [
+   "2026-12-25",
+   17672,
+   216418
   ]
  ]
 }
