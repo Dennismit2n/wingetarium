@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-25T10:33:30Z",
- "abgerufen": "2026-12-25T12:17:07Z",
+ "stand": "2026-12-26T02:51:17Z",
+ "abgerufen": "2026-12-26T11:43:08Z",
  "pakete": 17672,
- "manifeste": 216418,
- "versionen": 75672,
+ "manifeste": 216741,
+ "versionen": 75749,
  "kurznamen": 6911,
  "herausgeber": [
   [
@@ -30,7 +30,7 @@
  "tags": [
   [
    "cli",
-   1158
+   1159
   ],
   [
    "ai",
@@ -38,7 +38,7 @@
   ],
   [
    "windows",
-   547
+   548
   ],
   [
    "llm",
@@ -102,10 +102,10 @@
   ],
   [
    "foss",
-   340
+   341
   ],
   [
-   "electron",
+   "java",
    335
   ]
  ],
@@ -183,7 +183,7 @@
    "n": "PowerShell"
   },
   "JanDeDobbeleer.OhMyPosh": {
-   "v": "33.4.4",
+   "v": "33.5.1",
    "n": "Oh My Posh"
   },
   "Starship.Starship": {
@@ -6377,161 +6377,6 @@
      "0.3.7"
     ]
    ]
-  },
-  {
-   "d": "2026-11-26",
-   "p": [
-    [
-     "099popovB2c.OpenToolbox",
-     "OpenToolbox",
-     "0.4.1"
-    ],
-    [
-     "AgenticAIFoundation.gooseCLI.CUDA",
-     "goose CLI (CUDA)",
-     "1.61.1"
-    ],
-    [
-     "Alexbed.ALMP",
-     "Alexbed Light Media Player",
-     "8.3.0"
-    ],
-    [
-     "Alirul.Aideo",
-     "Aideo",
-     "0.9.10"
-    ],
-    [
-     "CathedralOS.Omega",
-     "Omega",
-     "0.1.0-alpha.3"
-    ],
-    [
-     "chrisdfennell.Pickets",
-     "Pickets",
-     "1.17.1"
-    ],
-    [
-     "Cyberneura.Astragal",
-     "Astragal",
-     "0.8.0"
-    ],
-    [
-     "DiskMend.DiskMend",
-     "DiskMend",
-     "1.0.19"
-    ],
-    [
-     "DonislawDev.TestingFilesGenerator.CLI",
-     "Testing Files Generator CLI",
-     "0.4.0"
-    ],
-    [
-     "erict16.RagdollMail",
-     "Ragdoll Mail",
-     "0.11.1"
-    ],
-    [
-     "EvarinthoSec.mtop",
-     "mtop",
-     "1.1.0"
-    ],
-    [
-     "FernandoErazo.TrafficBar",
-     "TrafficBar",
-     "1.2.0"
-    ],
-    [
-     "FrancescoBianco.PragmaChess",
-     "Pragma Chess",
-     "0.4.0"
-    ],
-    [
-     "hadufer.AIUsageMonitor",
-     "AI Usage Monitor",
-     "1.7.2"
-    ],
-    [
-     "HetoAndrade.DriverStatus",
-     "DriverStatus",
-     "1.10.0307"
-    ],
-    [
-     "idrispwala-web.golden-rules",
-     "golden-rules",
-     "0.1.1"
-    ],
-    [
-     "KeyNub.LicdTool",
-     "KeyNub licd-tool",
-     "1.1.1"
-    ],
-    [
-     "MilanMilanovic.AzTree",
-     "aztree",
-     "0.6.1"
-    ],
-    [
-     "NickOtmazgin.FluentVoicePro",
-     "FluentVoice Pro",
-     "1.6.7"
-    ],
-    [
-     "olamide226.avar",
-     "avar",
-     "0.14.2"
-    ],
-    [
-     "PayMaster.InputFixer",
-     "Input Fixer",
-     "1.1.36.72"
-    ],
-    [
-     "QuBI.QBrowse",
-     "QBrowse",
-     "1.5.1"
-    ],
-    [
-     "SafeDep.pmg",
-     "pmg",
-     "0.30.0"
-    ],
-    [
-     "Sanford.lshn",
-     "lshn",
-     "0.6.0"
-    ],
-    [
-     "TAPATCH.LinkMass",
-     "LinkMass",
-     "1.0.7"
-    ],
-    [
-     "TechyGeeksHome.AppGeek",
-     "AppGeek",
-     "1.1.4"
-    ],
-    [
-     "TechyGeeksHome.CleanGeek",
-     "CleanGeek",
-     "1.0.5"
-    ],
-    [
-     "TechyGeeksHome.DiskGeek",
-     "DiskGeek",
-     "1.1.1"
-    ],
-    [
-     "Wrench.Dashio",
-     "Dashio",
-     "0.1.2"
-    ],
-    [
-     "yubin1-0-4-6.AIRadar",
-     "AI Radar",
-     "0.1.1"
-    ]
-   ]
   }
  ],
  "verlauf": [
@@ -6749,6 +6594,11 @@
    "2026-12-25",
    17672,
    216418
+  ],
+  [
+   "2026-12-26",
+   17672,
+   216741
   ]
  ]
 }
